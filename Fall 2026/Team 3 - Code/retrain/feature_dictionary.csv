@@ -1,0 +1,11 @@
+field,unit,definition,availability
+date,date,Last trading session of the observed week,US trading calendar
+permco,identifier,CRSP issuing company identifier,Dated identity and historical holding
+stock_ret_20,decimal,Compounded stock daily total returns over 20 sessions ending at cutoff,Through cutoff close
+stock_ret_60,decimal,Compounded stock daily total returns over 60 sessions ending at cutoff,Through cutoff close
+stock_vol_20,decimal,Sample standard deviation of 20 daily returns times sqrt(252),Through cutoff close
+log_market_cap,natural log USD,Log of positive cutoff CRSP market capitalization converted from thousands to dollars,At cutoff
+xbi_ret_20,decimal,Compounded XBI daily total returns over the prior 20 sessions ending at cutoff,Through cutoff close
+cash_assets,fraction,Cash and short-term investments divided by positive total assets in the last qualifying fiscal quarter,RDQ strictly before cutoff and fiscal quarter end no more than 185 calendar days old
+verified_registration_90d_lb,count,Distinct qualifying public NCT registrations in the prior 90 calendar days; direct historically attributed lead,Actual first-post and attribution evidence strictly before cutoff
+target,decimal,Stock compounded 20-session total return minus XBI on the same sessions,Realized after exit close and used as a label only

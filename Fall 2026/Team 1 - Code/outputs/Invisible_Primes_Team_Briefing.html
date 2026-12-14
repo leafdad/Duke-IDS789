@@ -1,0 +1,296 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'/>
+<title>Invisible Primes Team Briefing</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;margin:0;background:#f7f8fa;color:#222;}
+header{background:#1d355c;color:#fff;padding:24px 32px;} header h1{margin:0 0 8px;}
+section{background:#fff;margin:16px 24px;padding:20px 24px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);}
+h2{color:#1d355c;margin-top:0;} ul{line-height:1.45;} img{max-width:100%;height:auto;border:1px solid #ddd;}
+nav a{color:#2a9d8f;margin-right:12px;}
+</style></head><body>
+<header><h1>Invisible Primes — Detailed Team Briefing</h1>
+<p>Open this file in Safari/Chrome if PowerPoint/Keynote fails. Same content as the slides.</p>
+<nav>
+<a href='#s1'>1</a>
+<a href='#s2'>2</a>
+<a href='#s3'>3</a>
+<a href='#s4'>4</a>
+<a href='#s5'>5</a>
+<a href='#s6'>6</a>
+<a href='#s7'>7</a>
+<a href='#s8'>8</a>
+<a href='#s9'>9</a>
+<a href='#s10'>10</a>
+<a href='#s11'>11</a>
+<a href='#s12'>12</a>
+<a href='#s13'>13</a>
+<a href='#s14'>14</a>
+<a href='#s15'>15</a>
+<a href='#s16'>16</a>
+<a href='#s17'>17</a>
+<a href='#s18'>18</a>
+<a href='#s19'>19</a>
+<a href='#s20'>20</a>
+<a href='#s21'>21</a>
+<a href='#s22'>22</a>
+<a href='#s23'>23</a>
+<a href='#s24'>24</a>
+<a href='#s25'>25</a>
+<a href='#s26'>26</a>
+<a href='#s27'>27</a>
+<a href='#s28'>28</a>
+<a href='#s29'>29</a>
+<a href='#s30'>30</a>
+<a href='#s31'>31</a>
+<a href='#s32'>32</a>
+<a href='#s33'>33</a>
+</nav></header>
+<section id='s1'><h2>1. Invisible Primes — Detailed Team Briefing</h2><ul>
+<li>This deck is a full write-up so teammates can get up to speed with no prior finance or ML knowledge.</li>
+<li>Project idea: find LendingClub borrowers graded D–G (risky on paper) who actually behave more like safer borrowers.</li>
+<li>We train ONE credit-default model. Investment/pricing usefulness is evaluation-only using real payments.</li>
+<li>Repo: github.com/gastonrgrant/Invisible_Primes_Project (public).</li>
+<li>Also see: DETAILED_TEAM_BRIEFING.md and Invisible_Primes_Team_Briefing.pdf in outputs/.</li>
+</ul>
+</section>
+<section id='s2'><h2>2. How to use these materials</h2><ul>
+<li>Read in order if you are new. Do not skip the glossary.</li>
+<li>01_/02_ notebooks = midterm history. 03_/04_ + scripts/ = current pipeline.</li>
+<li>outputs/ has charts, result tables, this presentation, PDF, and markdown briefing.</li>
+<li>If Keynote refuses a .pptx, open the PDF or HTML instead — same content.</li>
+</ul>
+</section>
+<section id='s3'><h2>3. The project in one paragraph</h2><ul>
+<li>LendingClub assigns each loan a grade (A–G) and interest rate based on perceived risk.</li>
+<li>Invisible primes = D–G loans our model rates as relatively safe.</li>
+<li>On later test loans, we check: (1) did they default like grade B? (2) was cash returned better than other D–G?</li>
+<li>Scope lock: one default model. Pricing story = evaluation of picks, not a second trained pricing model.</li>
+</ul>
+</section>
+<section id='s4'><h2>4. Business motivation</h2><ul>
+<li>Loans are often sold/bought. The seller’s grade and rate are the published risk price.</li>
+<li>If the label is sometimes wrong, a buyer can prefer high-rate loans that are safer than labeled.</li>
+<li>Analogy: buy a “subprime” loan cheaply if you believe the borrower is more creditworthy than the paper says.</li>
+<li>We are NOT studying rejected applicants. Data = loans LendingClub already approved (FICO generally 660+).</li>
+</ul>
+</section>
+<section id='s5'><h2>5. Exact questions we answer</h2><ul>
+<li>A) Among D–G loans, can we find a subset whose actual default rate is near grade B?</li>
+<li>B) Using real cash paid back, were those loans better investments than other D–G / comparable to A–B?</li>
+<li>C) Does a model beat simply trusting LendingClub’s grade, especially inside the same grade?</li>
+<li>Non-goals: not a live trading bot; not a model that predicts price as the training target.</li>
+</ul>
+</section>
+<section id='s6'><h2>6. Midterm feedback we designed around</h2><ul>
+<li>Pick one track and go deep — we chose the default model.</li>
+<li>State how missing outcomes are handled — we drop unresolved loans and explain why.</li>
+<li>State baselines — grade-only + logistic regression.</li>
+<li>Compare multiple ML models — logistic, random forest, gradient boosting.</li>
+<li>Keep the cool investment angle as evaluation with payment/recovery data.</li>
+</ul>
+</section>
+<section id='s7'><h2>7. Finance glossary — loan basics</h2><ul>
+<li>Principal = amount lent. Interest = extra cost of borrowing. Higher risk → higher rate.</li>
+<li>Installment = monthly payment. Term = 36 or 60 months in this data.</li>
+<li>Origination = issue date. Only info known then is fair as model input.</li>
+<li>Interest rate / APR here is int_rate (e.g., 19% vs 10%).</li>
+</ul>
+</section>
+<section id='s8'><h2>8. Finance glossary — grades vs FICO</h2><ul>
+<li>FICO = credit score. Higher usually safer.</li>
+<li>LendingClub grade A–G = platform risk bucket for the loan. Sub-grade A1–G5 is finer.</li>
+<li>In this project: Prime on paper = A–B. Subprime on paper = D–G.</li>
+<li>Why grade not FICO? Average FICO barely changes B→G while default rates explode. Grade encodes underwriting judgment.</li>
+</ul>
+</section>
+<section id='s9'><h2>9. Finance glossary — default and LGD</h2><ul>
+<li>Default/charge-off = borrower stops paying; lender writes loan off.</li>
+<li>Model target: is_default=1 for Charged Off/Default; 0 for Fully Paid.</li>
+<li>Recovery = money collected after charge-off. LGD = fraction lost on default.</li>
+<li>Midterm assumed LGD=60%. Now we measure cash: test defaults average about -62% return (observed LGD ~62%).</li>
+</ul>
+</section>
+<section id='s10'><h2>10. Finance glossary — return and prepayment</h2><ul>
+<li>Cash received = principal + interest + late fees + recoveries − collection fees.</li>
+<li>Realized return = cash received / loan amount − 1.</li>
+<li>Example: lend $10k, get $11k back → +10%. Get $8.8k back → -12%.</li>
+<li>Prepayment = early payoff. Less interest than full schedule. Already in the tape — we only count money actually paid.</li>
+<li>Our metric is a simple cash multiple (good for comparing groups), not a full bank IRR.</li>
+</ul>
+</section>
+<section id='s11'><h2>11. Visual: default risk by LendingClub grade</h2><ul>
+<li>Training-period defaults climb sharply from A to G.</li>
+<li>That is why grade is a strong baseline — and why D–G are “risky on paper.”</li>
+<li>Invisible primes live inside D–G: same paper label, better outcomes.</li>
+</ul>
+<p><img src='charts/grade_default_ladder.png' alt='grade_default_ladder.png'/></p>
+</section>
+<section id='s12'><h2>12. Data: what we use now</h2><ul>
+<li>Full LendingClub accepted tape (2007–2018Q4), public/CC0. See data/SOURCES.md.</li>
+<li>Upgrade vs midterm: payments, recoveries, richer loan_status (~2.26M rows historically).</li>
+<li>Raw CSV ~1.6GB is gitignored — download locally to re-run.</li>
+<li>Midterm 22121477 files kept only as historical course data.</li>
+</ul>
+</section>
+<section id='s13'><h2>13. Unresolved outcomes — what we dropped and why</h2><ul>
+<li>Dropped ~912,602 unresolved loans (Current / Late / In Grace / missing).</li>
+<li>Kept Fully Paid vs Charged Off/Default only.</li>
+<li>Why: supervised learning and honest evaluation need a known final outcome.</li>
+<li>Bias: resolved-only data overweights early defaults and early payoffs. Absolute returns look worse than a live book.</li>
+</ul>
+</section>
+<section id='s14'><h2>14. Time splits (no cheating)</h2><ul>
+<li>Train: issued 2014–2015 — fit models (~599k resolved).</li>
+<li>Validation: H1 2016 — choose winning model AND probability threshold (~175k).</li>
+<li>Test: mid-2016–2018 resolved — final numbers once (~344k).</li>
+<li>Date split mimics a buyer who only knows the past. Random splits would leak the future.</li>
+</ul>
+</section>
+<section id='s15'><h2>15. Features allowed vs forbidden</h2><ul>
+<li>Allowed: FICO, DTI, income, revolving credit, accounts, records/bankruptcies, mortgages, emp length, loan amount, loan-to-income, term, credit history, homeownership, purpose, verification, application type.</li>
+<li>Buyer models also see sub-grade number + interest rate.</li>
+<li>Forbidden as predictors: payments, recoveries, last payment, last FICO, outstanding principal, hardship/settlement (leakage).</li>
+<li>Those cash fields are used only AFTER prediction for investment evaluation.</li>
+</ul>
+</section>
+<section id='s16'><h2>16. ML basics for the team</h2><ul>
+<li>Supervised classification: learn from past loans labeled default yes/no.</li>
+<li>Output = probability of default between 0 and 1.</li>
+<li>Train fit → validation select → test report once.</li>
+<li>Accuracy is a bad goal when most loans don’t default (always saying “paid” looks accurate but is useless).</li>
+</ul>
+</section>
+<section id='s17'><h2>17. Models compared</h2><ul>
+<li>Logistic regression — classic, interpretable baseline.</li>
+<li>Random forest — many trees averaged; nonlinear patterns.</li>
+<li>Histogram gradient boosting — trees in sequence correcting errors; often strong on tables.</li>
+<li>Each in borrower-only and buyer (adds grade/rate) versions.</li>
+<li>Baselines: grade-only historical rates + logistic borrower-only.</li>
+<li>Why not only boosting? Instructor asked for a bakeoff.</li>
+</ul>
+</section>
+<section id='s18'><h2>18. Metrics in plain English</h2><ul>
+<li>ROC-AUC: ranking quality. 0.5 = coin flip, 1.0 = perfect.</li>
+<li>PR-AUC: cares more when defaults are the rarer class.</li>
+<li>Within-grade ROC-AUC: ranking inside the SAME letter grade — the key thesis metric.</li>
+<li>If within-grade AUC ~0.5, same-grade loans are indistinguishable → no invisible-prime opportunity.</li>
+</ul>
+</section>
+<section id='s19'><h2>19. How we define an invisible prime</h2><ul>
+<li>1) Train on 2014–2015.</li>
+<li>2) On validation, pick winning model by within-grade ROC-AUC.</li>
+<li>3) On validation D–G loans, choose a probability threshold so flagged default rate ≈ grade B.</li>
+<li>4) Freeze model + threshold.</li>
+<li>5) On test: grade in {D,E,F,G} AND predicted default ≤ threshold (~0.136).</li>
+<li>6) Report actual defaults and realized cash vs comparison groups.</li>
+</ul>
+</section>
+<section id='s20'><h2>20. Bakeoff chart (validation within-grade ROC-AUC)</h2><ul>
+<li>Winner: hgb_buyer (gradient boosting + grade/rate).</li>
+<li>Validation ROC-AUC ~0.729; within-grade ~0.618.</li>
+<li>Test ROC-AUC ~0.700; within-grade ~0.603.</li>
+<li>Grade-only within-grade ~0.54 — barely better than chance inside a letter.</li>
+<li>Buyer models beat borrower-only: we refine LendingClub’s grade, we don’t ignore it.</li>
+</ul>
+<p><img src='charts/model_bakeoff.png' alt='model_bakeoff.png'/></p>
+</section>
+<section id='s21'><h2>21. Default results (TEST)</h2><ul>
+<li>Prime A–B: 151,103 loans, 12.5% default, 9.4% avg interest.</li>
+<li>Grade B: 98,424 loans, 15.6% default, 10.6% interest.</li>
+<li>Invisible primes: 1,699 loans, 15.6% default, 19.3% interest.</li>
+<li>Other D–G: 82,121 loans, 37.5% default, 21.6% interest.</li>
+<li>Headline: same default rate as grade B, roughly double the interest rate.</li>
+<li>Niche: ~2% of D–G — not “most subprime is fine.”</li>
+</ul>
+</section>
+<section id='s22'><h2>22. Chart: default rates by group</h2><ul>
+<li>Invisible primes align with grade B / near prime defaults.</li>
+<li>Other D–G are much worse.</li>
+</ul>
+<p><img src='charts/default_rates_by_group.png' alt='default_rates_by_group.png'/></p>
+</section>
+<section id='s23'><h2>23. What makes them “invisible”?</h2><ul>
+<li>FICO similar to other D–G — score alone does not reveal them.</li>
+<li>Lower debt-to-income (median ~13 vs ~21).</li>
+<li>Much smaller loan relative to income (median ~4% vs ~25%).</li>
+<li>Interpretation: grade overstates risk for low-leverage borrowers.</li>
+<li>Clarification: misgraded approved near-prime FICO borrowers — not proof about rejected deep-subprime applicants.</li>
+</ul>
+</section>
+<section id='s24'><h2>24. Investment results (TEST) — real cash</h2><ul>
+<li>Uses actual payments, prepayments, recoveries — no assumed 60% LGD.</li>
+<li>Invisible primes: -1.2% avg realized return.</li>
+<li>Prime A–B: -1.4%. Grade B: -2.4%. Other D–G: -14.0%.</li>
+<li>Relative headline: flagged loans ≈ prime on cash; crush blind D–G.</li>
+<li>Absolute levels need care — next slides explain negative averages.</li>
+</ul>
+</section>
+<section id='s25'><h2>25. Chart: realized returns by group</h2><ul>
+<li>Compare bars to each other. Do not over-read absolute negativity.</li>
+</ul>
+<p><img src='charts/realized_returns_by_group.png' alt='realized_returns_by_group.png'/></p>
+</section>
+<section id='s26'><h2>26. Did we capture prepayments and real LGD? YES</h2><ul>
+<li>Prepayments: yes — only actual interest/principal recorded counts.</li>
+<li>Recoveries: yes — recoveries minus collection fees.</li>
+<li>Test fully paid (~78%): avg return ~ +10.0%.</li>
+<li>Test defaults (~22%): avg return ~ -62.3% (observed LGD ~62%).</li>
+<li>Post-charge-off recoveries alone ~6.7% of loan amount on average.</li>
+</ul>
+</section>
+<section id='s27'><h2>27. Why realized returns can be negative</h2><ul>
+<li>Paid loans make money (~+10%). Defaults lose a lot (~-62%).</li>
+<li>With ~22% defaults in this resolved test slice, averages can fall below zero.</li>
+<li>Early payoffs also cap upside on paid loans.</li>
+<li>Negative group average ≠ “idea is nonsense.” Compare groups.</li>
+</ul>
+<p><img src='charts/why_returns_negative.png' alt='why_returns_negative.png'/></p>
+</section>
+<section id='s28'><h2>28. Why the test sample biases absolute returns down</h2><ul>
+<li>We exclude Current loans still paying on schedule.</li>
+<li>What remains finished already — paid (often early) or charged off.</li>
+<li>That overweights painful defaults and interest-light early payoffs.</li>
+<li>Presentation rule: lead with relative gaps (IP vs other D–G; IP vs A–B).</li>
+<li>Say out loud that absolute levels are biased by resolved-only evaluation.</li>
+</ul>
+</section>
+<section id='s29'><h2>29. Business meaning of the investment result</h2><ul>
+<li>Buying D–G blindly did poorly on cash in this window (~-14%).</li>
+<li>Buying only invisible primes landed near prime A–B cash (~-1.2% vs -1.4%) with ~19% rates on paper.</li>
+<li>That is evaluation-only pricing usefulness: default-model picks identify better cash outcomes inside risky grades.</li>
+<li>We did not estimate a market clearing price or train a return-prediction model.</li>
+</ul>
+</section>
+<section id='s30'><h2>30. Limitations (say these out loud)</h2><ul>
+<li>Resolved-only bias on absolute returns/defaults.</li>
+<li>One macro window (2016–2018), not a deep recession test.</li>
+<li>Small selected set (~1.7k) — niche, not a huge hidden market.</li>
+<li>Loan-size confound: small loan-to-income may drive safety.</li>
+<li>No rejected applicants — cannot claim deep-subprime declines.</li>
+<li>Simple cash multiple ≠ full IRR. Fairness: state/etc. need care in real lending.</li>
+<li>Threshold is a modeling choice (match grade-B defaults on validation).</li>
+</ul>
+</section>
+<section id='s31'><h2>31. Do not overclaim</h2><ul>
+<li>Don’t: “Bad credit people are secretly prime.” Do: “Among approved D–G, a subset defaults like grade B.”</li>
+<li>Don’t: “We built a pricing model.” Do: “We evaluate picks with realized cash.”</li>
+<li>Don’t: “-1.2% proves live losses.” Do: “Absolute levels biased; relative gap vs other D–G is large.”</li>
+<li>Don’t: “Only boosting is valid.” Do: “Three families compared; boosting buyer won on validation.”</li>
+</ul>
+</section>
+<section id='s32'><h2>32. How to reproduce</h2><ul>
+<li>1) Clone repo. 2) Put accepted_2007_to_2018Q4.csv in data/raw/ (see SOURCES.md).</li>
+<li>3) pip/conda env with pandas, sklearn, pyarrow, matplotlib, seaborn, python-pptx, reportlab.</li>
+<li>4) python scripts/prep_full_lendingclub.py</li>
+<li>5) python scripts/run_model_bakeoff.py</li>
+<li>6) python scripts/build_presentation.py</li>
+</ul>
+</section>
+<section id='s33'><h2>33. Bottom line</h2><ul>
+<li>One default model finds D–G loans that default like grade B (15.6%) while paying ~19% interest.</li>
+<li>Other D–G default ~37.5%. Invisible primes are a small niche (~1,699 test loans).</li>
+<li>With real payments/recoveries, their cash outcomes ≈ prime A–B and far better than blind D–G.</li>
+<li>Absolute returns are dragged down by resolved-only evaluation — emphasize relative comparisons.</li>
+<li>Pricing is evaluation-only. Ready for the team to turn this into the oral presentation.</li>
+</ul>
+</section>
+</body></html>

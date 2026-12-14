@@ -1,0 +1,889 @@
+rank,accession,filing_issuer,filed_date,keyword_hit,review_group,decision,previously_known,release_date,trial_key,sec_url
+1,0001193125-21-195039,ORIC,2021-06-21,0,top 50,qualifying,0,2021-06-02,ORIC-101 + nab-paclitaxel phase 1b,https://www.sec.gov/Archives/edgar/data/1796280/000119312521195039/d183984dex991.htm
+2,0001280600-21-000045,XLRN,2021-06-17,1,top 50,qualifying,0,2021-06-11,BEYOND,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000045/xlrn-20210611xform8kxex991.htm
+3,0001493152-21-009906,VBIV,2021-04-28,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221009906/ex99-1.htm
+4,0001104659-21-049830,RIGL,2021-04-13,1,top 50,qualifying,1,2021-04-13,fostamatinib hospitalized COVID-19 phase 2,https://www.sec.gov/Archives/edgar/data/1034842/000110465921049830/tm2112882d1_ex99-1.htm
+5,0001070081-21-000015,PTCT,2021-05-04,0,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1070081/000107008121000015/ptct-20210504ex9919ca02a.htm
+6,0001193125-21-112486,ITOS,2021-04-12,0,top 50,outside holdings,0,2021-04-10,,https://www.sec.gov/Archives/edgar/data/1808865/000119312521112486/d166644dex991.htm
+7,0001564590-21-024017,FATE,2021-05-05,1,top 50,qualifying,0,2021-05-05,PROTECT ProTmune phase 2,https://www.sec.gov/Archives/edgar/data/1434316/000156459021024017/fate-ex991_19.htm
+8,0001193125-21-202603,CERE,2021-06-29,0,top 50,qualifying,0,2021-06-29,CVL-231 schizophrenia phase 1b,https://www.sec.gov/Archives/edgar/data/1805387/000119312521202603/d158663dex991.htm
+9,0001214659-21-004353,HGEN,2021-04-20,0,top 50,outside holdings,0,2021-04-19,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921004353/ex99_1.htm
+10,0001558370-21-004140,BPMC,2021-04-12,0,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1597264/000155837021004140/bpmc-20210410xex99d1.htm
+11,0001193125-21-201090,KYMR,2021-06-28,0,top 50,qualifying,0,2021-06-28,KT-474 phase 1,https://www.sec.gov/Archives/edgar/data/1815442/000119312521201090/d161011dex991.htm
+12,0001193125-21-188257,FMTX,2021-06-11,0,top 50,qualifying,0,2021-06-11,etavopivat phase 1 NCT03815695,https://www.sec.gov/Archives/edgar/data/1538927/000119312521188257/d165336dex991.htm
+13,0001564590-21-032550,CRIS,2021-06-11,0,top 50,qualifying,0,2021-06-11,CA-4948 AML/MDS phase 1/2,https://www.sec.gov/Archives/edgar/data/1108205/000156459021032550/d149821dex991.htm
+14,0001193125-21-189542,RAPT,2021-06-14,0,top 50,outside holdings,0,2021-06-14,,https://www.sec.gov/Archives/edgar/data/1673772/000119312521189542/d181504dex991.htm
+15,0001171843-21-004277,GBT,2021-06-11,0,top 50,previous or repeated,0,2021-06-11,,https://www.sec.gov/Archives/edgar/data/1629137/000117184321004277/exh_991.htm
+16,0001193125-21-152536,MRNA,2021-05-06,0,top 50,qualifying,0,2021-05-06,TeenCOVE,https://www.sec.gov/Archives/edgar/data/1682852/000119312521152536/d343911dex991.htm
+17,0001193125-21-112437,SAGE,2021-04-12,1,top 50,qualifying,1,2021-04-12,KINETIC,https://www.sec.gov/Archives/edgar/data/1597553/000119312521112437/d168581dex991.htm
+18,0001193805-21-000630,ARCT,2021-05-10,0,top 50,qualifying,0,2021-05-10,ARCT-021 phase 2 NCT04668339,https://www.sec.gov/Archives/edgar/data/1768224/000119380521000630/e620580_ex99-1.htm
+19,0001104659-21-069398,BDTX,2021-05-19,0,top 50,qualifying,0,2021-05-19,MasterKey-01 BDTX-189,https://www.sec.gov/Archives/edgar/data/1701541/000110465921069398/tm2116976d1_ex99-1.htm
+20,0001564590-21-022707,SRPT,2021-05-03,0,top 50,qualifying,0,2021-05-03,MOMENTUM NCT04004065,https://www.sec.gov/Archives/edgar/data/873303/000156459021022707/srpt-ex991_24.htm
+21,0001193125-21-132903,ALDX,2021-04-27,1,top 50,qualifying,0,2021-04-27,INVIGORATE,https://www.sec.gov/Archives/edgar/data/1341235/000119312521132903/d39940dex992.htm
+22,0001664710-21-000046,KROS,2021-06-22,0,top 50,qualifying,0,2021-06-22,KER-050 MDS phase 2,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000046/exhibit992050updatepr.htm
+23,0001193125-21-150030,DCPH,2021-05-04,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1654151/000119312521150030/d234603dex991.htm
+24,0001280600-21-000042,XLRN,2021-05-19,1,top 50,qualifying,0,2021-05-19,SPECTRA,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000042/xlrn-20210519ex992.htm
+25,0000875045-21-000025,BIIB,2021-04-22,1,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/875045/000087504521000025/exhibit991-q12021pressrele.htm
+26,0001564590-21-024052,ALEC,2021-05-05,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1653087/000156459021024052/alec-ex991_6.htm
+27,0001493152-21-008474,VBIV,2021-04-12,0,top 50,qualifying,0,2021-04-12,BRII-179 VBI-2601 phase 1b/2a,https://www.sec.gov/Archives/edgar/data/764195/000149315221008474/ex99-1.htm
+28,0001104659-21-053355,OCGN,2021-04-22,1,top 50,outside holdings,0,2021-04-21,,https://www.sec.gov/Archives/edgar/data/1372299/000110465921053355/tm2113722d1_ex99-1.htm
+29,0001193125-21-183002,HARP,2021-06-04,1,top 50,outside holdings,0,2021-06-04,,https://www.sec.gov/Archives/edgar/data/1708493/000119312521183002/d191082dex991.htm
+30,0001558370-21-004378,TGTX,2021-04-16,1,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1001316/000155837021004378/tgtx-20210416xex99d1.htm
+31,0001193125-21-188265,AGIO,2021-06-11,1,top 50,unresolved,0,2021-06-11,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521188265/d843751dex991.htm
+32,0001493152-21-015053,VBIV,2021-06-23,0,top 50,qualifying,0,2021-06-23,BRII-179 VBI-2601 phase 1b/2a,https://www.sec.gov/Archives/edgar/data/764195/000149315221015053/ex99-1.htm
+33,0001157523-21-000429,SRRK,2021-04-06,1,top 50,qualifying,0,2021-04-06,TOPAZ apitegromab,https://www.sec.gov/Archives/edgar/data/1727196/000115752321000429/a52406941ex99_1.htm
+34,0001493152-21-010348,LCTX,2021-05-03,0,top 50,outside holdings,0,2021-05-03,,https://www.sec.gov/Archives/edgar/data/876343/000149315221010348/ex99-1.htm
+35,0001293971-21-000045,BLUE,2021-05-21,1,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000045/exhibit99120210521.htm
+36,0001104659-21-080835,NVAX,2021-06-14,1,top 50,qualifying,1,2021-06-14,PREVENT-19,https://www.sec.gov/Archives/edgar/data/1000694/000110465921080835/tm2119609d1_ex99-1.htm
+37,0001564590-21-034575,FDMT,2021-06-25,0,top 50,outside holdings,0,2021-06-24,,https://www.sec.gov/Archives/edgar/data/1650648/000156459021034575/fdmt-ex991_58.htm
+38,0001193125-21-120458,MDXG,2021-04-19,0,top 50,outside holdings,0,2021-04-19,,https://www.sec.gov/Archives/edgar/data/1376339/000119312521120458/d95836dex991.htm
+39,0001293971-21-000049,BLUE,2021-06-11,0,top 50,unresolved,0,2021-06-11,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000049/exhibit99120210611.htm
+40,0001564590-21-027569,NKTX,2021-05-13,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1787400/000156459021027569/nktx-ex991_6.htm
+41,0001104659-21-061696,RIGL,2021-05-05,1,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1034842/000110465921061696/tm2115248d1_ex99-1.htm
+42,0001171843-21-003256,CLDX,2021-05-06,0,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/744218/000117184321003256/exh_991.htm
+43,0001104659-21-075173,MORF,2021-06-01,0,top 50,outside holdings,0,2021-05-28,,https://www.sec.gov/Archives/edgar/data/1679363/000110465921075173/tm2118181d1_ex99-1.htm
+44,0001564590-21-026296,PRLD,2021-05-11,0,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1678660/000156459021026296/prld-ex991_6.htm
+45,0001193125-21-175479,VIR,2021-05-27,1,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000119312521175479/d129136dex991.htm
+46,0001280600-21-000021,XLRN,2021-04-05,1,top 50,other,0,2021-04-05,,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000021/xlrn-20210405form8xkex991.htm
+47,0001664710-21-000028,KROS,2021-05-12,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000028/exhibit991ehaabstracts2021.htm
+48,0001193125-21-153291,IGMS,2021-05-06,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1496323/000119312521153291/d940389dex991.htm
+49,0001157523-21-000536,ALNY,2021-04-29,0,top 50,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1178670/000115752321000536/a52420138ex991.htm
+50,0001193125-21-150866,CLVS,2021-05-05,0,top 50,other,0,,,https://www.sec.gov/Archives/edgar/data/1466301/000119312521150866/d171599dex991.htm
+51,0001725160-21-000146,ZNTL,2021-06-28,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1725160/000172516021000146/0001725160-21-000146.txt
+52,0001104659-21-065487,AKRO,2021-05-13,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921065487/0001104659-21-065487.txt
+53,0001193125-21-182269,CGEM,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1789972/000119312521182269/0001193125-21-182269.txt
+54,0001104659-21-081758,ALT,2021-06-16,0,random 40,qualifying,0,2021-06-16,ALT-801 phase 1,https://www.sec.gov/Archives/edgar/data/1326190/000110465921081758/tm2119883d1_ex99-1.htm
+55,0001564590-21-027217,FREQ,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1703647/000156459021027217/0001564590-21-027217.txt
+56,0001564590-21-017609,TPTX,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021017609/0001564590-21-017609.txt
+57,0001701541-21-000024,BDTX,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1701541/000170154121000024/0001701541-21-000024.txt
+58,0001564590-21-024938,ENTA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1177648/000156459021024938/0001564590-21-024938.txt
+59,0001773427-21-000007,SWTX,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1773427/000177342721000007/0001773427-21-000007.txt
+60,0001104659-21-086854,ALT,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326190/000110465921086854/0001104659-21-086854.txt
+61,0001564590-21-026328,FLXN,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1419600/000156459021026328/0001564590-21-026328.txt
+62,0001725160-21-000127,ZNTL,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1725160/000172516021000127/0001725160-21-000127.txt
+63,0001410939-21-000027,ISEE,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1410939/000141093921000027/0001410939-21-000027.txt
+64,0001564590-21-031300,KZR,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1645666/000156459021031300/0001564590-21-031300.txt
+65,0001564590-21-026974,FLXN,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1419600/000156459021026974/0001564590-21-026974.txt
+66,0001193125-21-188845,INO,2021-06-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1055726/000119312521188845/0001193125-21-188845.txt
+67,0001493152-21-010839,VBIV,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221010839/0001493152-21-010839.txt
+68,0001193125-21-190532,SAGE,2021-06-15,1,known outside both,qualifying,1,2021-06-15,WATERFALL,https://www.sec.gov/Archives/edgar/data/1597553/000119312521190532/d28609dex991.htm
+69,0001737287-21-000025,ALLO,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737287/000173728721000025/0001737287-21-000025.txt
+70,0001104659-21-076114,REPL,2021-06-03,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921076114/0001104659-21-076114.txt
+71,0001564590-21-025754,STOK,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1623526/000156459021025754/0001564590-21-025754.txt
+72,0001739614-21-000078,INBX,2021-06-21,0,random 40,outside holdings,0,2021-06-21,,https://www.sec.gov/Archives/edgar/data/1739614/000173961421000078/june2021chondropr.htm
+73,0001628280-21-009437,OCGN,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000162828021009437/0001628280-21-009437.txt
+74,0001193125-21-200994,VIR,2021-06-28,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000119312521200994/0001193125-21-200994.txt
+75,0001104659-21-084082,BTAI,2021-06-22,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1720893/000110465921084082/0001104659-21-084082.txt
+76,0001564590-21-025718,IDYA,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1676725/000156459021025718/0001564590-21-025718.txt
+77,0001193125-21-152486,ALDX,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1341235/000119312521152486/0001193125-21-152486.txt
+78,0001558370-21-004308,PTCT,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1070081/000155837021004308/0001558370-21-004308.txt
+79,0001140361-21-016639,RCKT,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1281895/000114036121016639/0001140361-21-016639.txt
+80,0001171843-21-003209,AGEN,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1098972/000117184321003209/0001171843-21-003209.txt
+81,0000882095-21-000010,GILD,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882095/000088209521000010/0000882095-21-000010.txt
+82,0001193125-21-201044,NTLA,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000119312521201044/0001193125-21-201044.txt
+83,0001628280-21-006756,CRDF,2021-04-12,1,random 40,unresolved,0,2021-04-12,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021006756/a994ex041221.htm
+84,0001193125-21-182190,IBRX|NK,2021-06-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521182190/0001193125-21-182190.txt
+85,0001280600-21-000053,XLRN,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000053/0001280600-21-000053.txt
+86,0000886163-21-000064,LGND,2021-05-03,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/886163/000088616321000064/0000886163-21-000064.txt
+87,0001214659-21-005298,HGEN,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921005298/0001214659-21-005298.txt
+88,0001104659-21-063452,RUBY,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1709401/000110465921063452/0001104659-21-063452.txt
+89,0001804220-21-000015,REGN,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/872589/000180422021000015/0001804220-21-000015.txt
+90,0001628280-21-011401,CRDF,2021-06-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021011401/0001628280-21-011401.txt
+91,0001493152-21-015480,VBIV,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221015480/0001493152-21-015480.txt
+92,0001104659-21-062394,NTRA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1604821/000110465921062394/0001104659-21-062394.txt
+93,0001293971-21-000043,BLUE,2021-05-19,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000043/0001293971-21-000043.txt
+94,0001104659-21-062079,ALBO,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1322505/000110465921062079/0001104659-21-062079.txt
+95,0001193125-21-200992,IDYA,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1676725/000119312521200992/0001193125-21-200992.txt
+96,0001679363-21-000009,MORF,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679363/000167936321000009/0001679363-21-000009.txt
+97,0001370053-21-000046,ANAB,2021-06-03,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1370053/000137005321000046/0001370053-21-000046.txt
+98,0001689813-21-000094,BHVN,2021-06-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000094/0001689813-21-000094.txt
+99,0001564590-21-024953,DVAX,2021-05-06,1,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021024953/dvax-ex991_24.htm
+100,0001564590-21-028892,STRO,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1382101/000156459021028892/0001564590-21-028892.txt
+101,0001104659-21-064642,NVAX,2021-05-11,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921064642/0001104659-21-064642.txt
+102,0001564590-21-021350,VKTX,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1607678/000156459021021350/0001564590-21-021350.txt
+103,0001193125-21-177835,BBIO,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1743881/000119312521177835/0001193125-21-177835.txt
+104,0001193125-21-159820,AVRO,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1681087/000119312521159820/0001193125-21-159820.txt
+105,0001140361-21-016094,INSM,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1104506/000114036121016094/0001140361-21-016094.txt
+106,0001628280-21-008912,ARQT,2021-05-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787306/000162828021008912/0001628280-21-008912.txt
+107,0001564590-21-024506,KYMR,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1815442/000156459021024506/0001564590-21-024506.txt
+108,0001193125-21-152681,ALVR,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1754068/000119312521152681/0001193125-21-152681.txt
+109,0001564590-21-026975,CRIS,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1108205/000156459021026975/0001564590-21-026975.txt
+110,0001628280-21-010699,OCGN,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000162828021010699/0001628280-21-010699.txt
+111,0001171843-21-002469,BCRX,2021-04-14,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321002469/0001171843-21-002469.txt
+112,0001104659-21-069613,REPL,2021-05-20,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921069613/0001104659-21-069613.txt
+113,0001082554-21-000018,UTHR,2021-05-05,1,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000108255421000018/uthrq12021-ex991.htm
+114,0001558370-21-005175,BPMC,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597264/000155837021005175/0001558370-21-005175.txt
+115,0001171843-21-003417,GBT,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1629137/000117184321003417/0001171843-21-003417.txt
+116,0001104659-21-049547,AKRO,2021-04-13,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921049547/0001104659-21-049547.txt
+117,0001193125-21-148949,SAGE,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597553/000119312521148949/0001193125-21-148949.txt
+118,0001564590-21-028550,SRPT,2021-05-18,0,known outside both,qualifying,1,2021-05-18,ENDEAVOR NCT04626674,https://www.sec.gov/Archives/edgar/data/873303/000156459021028550/srpt-ex991_15.htm
+119,0001564590-21-026983,KZR,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1645666/000156459021026983/0001564590-21-026983.txt
+120,0001437749-21-010590,VXRT,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/72444/000143774921010590/0001437749-21-010590.txt
+121,0001370053-21-000039,ANAB,2021-05-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1370053/000137005321000039/0001370053-21-000039.txt
+122,0000950103-21-006953,PGEN,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1356090/000095010321006953/0000950103-21-006953.txt
+123,0001493152-21-011082,VBIV,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221011082/0001493152-21-011082.txt
+124,0001193125-21-162215,BBIO,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1743881/000119312521162215/0001193125-21-162215.txt
+125,0001453687-21-000068,SELB,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1453687/000145368721000068/0001453687-21-000068.txt
+126,0001654954-21-006883,VTGN,2021-06-15,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421006883/0001654954-21-006883.txt
+127,0001628280-21-009454,OCGN,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000162828021009454/0001628280-21-009454.txt
+128,0001654954-21-006720,CVM,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/725363/000165495421006720/0001654954-21-006720.txt
+129,0001193125-21-149022,MCRB,2021-05-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1609809/000119312521149022/0001193125-21-149022.txt
+130,0001628280-21-011981,OCGN,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000162828021011981/0001628280-21-011981.txt
+131,0001280600-21-000037,XLRN,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000037/0001280600-21-000037.txt
+132,0001171843-21-003086,CYTK,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003086/0001171843-21-003086.txt
+133,0001157523-21-000657,SRRK,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1727196/000115752321000657/0001157523-21-000657.txt
+134,0001193125-21-105632,ACAD,2021-04-05,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1070494/000119312521105632/0001193125-21-105632.txt
+135,0001564590-21-024034,TPTX,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021024034/0001564590-21-024034.txt
+136,0001764013-21-000051,IMVT,2021-06-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1764013/000176401321000051/0001764013-21-000051.txt
+137,0001193125-21-146637,AVRO,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1681087/000119312521146637/0001193125-21-146637.txt
+138,0001558370-21-007728,VSTM,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1526119/000155837021007728/0001558370-21-007728.txt
+139,0000950170-21-000231,RARE,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000231/0000950170-21-000231.txt
+140,0001104659-21-084349,QURE,2021-06-23,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921084349/0001104659-21-084349.txt
+141,0001104659-21-060519,KNSA,2021-05-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1730430/000110465921060519/0001104659-21-060519.txt
+142,0000914475-21-000035,NBIX,2021-05-05,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/914475/000091447521000035/0000914475-21-000035.txt
+143,0001193125-21-177693,AMGN,2021-06-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/318154/000119312521177693/0001193125-21-177693.txt
+144,0001193125-21-114845,MRNA,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1682852/000119312521114845/0001193125-21-114845.txt
+145,0001564590-21-027525,AMTI,2021-05-13,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1801777/000156459021027525/amti-ex991_6.htm
+146,0001214659-21-006069,HGEN,2021-05-28,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921006069/0001214659-21-006069.txt
+147,0001564590-21-031676,DTIL,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021031676/0001564590-21-031676.txt
+148,0001559053-21-000013,PRTA,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000155905321000013/0001559053-21-000013.txt
+149,0001564590-21-024065,RCUS,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1724521/000156459021024065/0001564590-21-024065.txt
+150,0001193125-21-192746,AVRO,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1681087/000119312521192746/0001193125-21-192746.txt
+151,0001104659-21-080820,PTGX,2021-06-14,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1377121/000110465921080820/0001104659-21-080820.txt
+152,0001564590-21-026549,SNDX,2021-05-11,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1395937/000156459021026549/0001564590-21-026549.txt
+153,0001104659-21-059747,RYTM,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1649904/000110465921059747/0001104659-21-059747.txt
+154,0000950170-21-000078,RARE,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000078/0000950170-21-000078.txt
+155,0001157523-21-000791,SRRK,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1727196/000115752321000791/0001157523-21-000791.txt
+156,0001193125-21-152435,EPZM,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1571498/000119312521152435/0001193125-21-152435.txt
+157,0001193125-21-138322,AGIO,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521138322/0001193125-21-138322.txt
+158,0000944809-21-000025,OPK,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000025/0000944809-21-000025.txt
+159,0001493152-21-013294,LCTX,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/876343/000149315221013294/0001493152-21-013294.txt
+160,0001564590-21-027197,TCRR,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1750019/000156459021027197/0001564590-21-027197.txt
+161,0001193125-21-148358,ITOS,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1808865/000119312521148358/0001193125-21-148358.txt
+162,0001564590-21-025101,HARP,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1708493/000156459021025101/0001564590-21-025101.txt
+163,0001171843-21-003205,BCRX,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321003205/0001171843-21-003205.txt
+164,0001104659-21-086825,IOVA,2021-06-29,0,random 40,qualifying,0,2021-06-29,IOV-COM-202 cohort 3B NCT03645928,https://www.sec.gov/Archives/edgar/data/1425205/000110465921086825/tm2120950d1_ex99-1.htm
+165,0001193125-21-190551,IBRX|NK,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521190551/0001193125-21-190551.txt
+166,0001104659-21-063372,FOLD,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1178879/000110465921063372/0001104659-21-063372.txt
+167,0001193125-21-160498,ITOS,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1808865/000119312521160498/0001193125-21-160498.txt
+168,0001558370-21-008549,VSTM,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1526119/000155837021008549/0001558370-21-008549.txt
+169,0001157523-21-000719,SRRK,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1727196/000115752321000719/0001157523-21-000719.txt
+170,0001171843-21-003628,CYTK,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003628/0001171843-21-003628.txt
+171,0001104659-21-063384,BTAI,2021-05-10,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1720893/000110465921063384/0001104659-21-063384.txt
+172,0001564590-21-024966,ORIC,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1796280/000156459021024966/0001564590-21-024966.txt
+173,0001628280-21-009093,ARNA,2021-05-05,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1080709/000162828021009093/0001628280-21-009093.txt
+174,0001171843-21-003166,GBT,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1629137/000117184321003166/0001171843-21-003166.txt
+175,0001551152-21-000013,ABBV,2021-04-30,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1551152/000155115221000013/0001551152-21-000013.txt
+176,0001558370-21-006573,TGTX,2021-05-10,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001316/000155837021006573/0001558370-21-006573.txt
+177,0001193125-21-113928,CERE,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1805387/000119312521113928/0001193125-21-113928.txt
+178,0001193125-21-158457,PRLD,2021-05-12,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1678660/000119312521158457/d905614dex991.htm
+179,0001654954-21-007382,VTGN,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421007382/0001654954-21-007382.txt
+180,0001564590-21-019003,DTIL,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021019003/0001564590-21-019003.txt
+181,0001654954-21-006329,VTGN,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421006329/0001654954-21-006329.txt
+182,0001104659-21-060485,INCY,2021-05-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/879169/000110465921060485/0001104659-21-060485.txt
+183,0000831547-21-000037,SPPI,2021-05-13,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/831547/000083154721000037/0000831547-21-000037.txt
+184,0001171843-21-002424,CYTK,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321002424/0001171843-21-002424.txt
+185,0001104659-21-045097,UTHR,2021-04-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921045097/0001104659-21-045097.txt
+186,0000939767-21-000044,EXEL,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/939767/000093976721000044/0000939767-21-000044.txt
+187,0001193125-21-204868,FREQ,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1703647/000119312521204868/0001193125-21-204868.txt
+188,0001104659-21-085789,AKRO,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921085789/0001104659-21-085789.txt
+189,0001728117-21-000054,GOSS,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1728117/000172811721000054/0001728117-21-000054.txt
+190,0001679082-21-000016,MYOV,2021-05-11,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679082/000167908221000016/0001679082-21-000016.txt
+191,0001564590-21-025019,VIR,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000156459021025019/0001564590-21-025019.txt
+192,0001737287-21-000021,ALLO,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737287/000173728721000021/0001737287-21-000021.txt
+193,0001193125-21-153274,SPRO,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1701108/000119312521153274/0001193125-21-153274.txt
+194,0001206774-21-001419,GERN,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/886744/000120677421001419/0001206774-21-001419.txt
+195,0001557142-21-000053,KDMN,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1557142/000155714221000053/0001557142-21-000053.txt
+196,0001193125-21-158413,MDXG,2021-05-12,0,random 40,outside holdings,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000119312521158413/d143041dex991.htm
+197,0001104659-21-069880,IOVA,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921069880/0001104659-21-069880.txt
+198,0001399529-21-000087,DRNA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1399529/000139952921000087/0001399529-21-000087.txt
+199,0001171843-21-004610,CYTK,2021-06-30,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321004610/0001171843-21-004610.txt
+200,0001104659-21-049327,IOVA,2021-04-12,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921049327/0001104659-21-049327.txt
+201,0001171843-21-003208,CYTK,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003208/0001171843-21-003208.txt
+202,0001689548-21-000041,PRAX,2021-05-11,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000168954821000041/0001689548-21-000041.txt
+203,0001628280-21-009284,CRDF,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021009284/0001628280-21-009284.txt
+204,0001293971-21-000040,BLUE,2021-05-05,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000040/0001293971-21-000040.txt
+205,0001171843-21-004333,CYTK,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321004333/0001171843-21-004333.txt
+206,0000831547-21-000014,SPPI,2021-04-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/831547/000083154721000014/0000831547-21-000014.txt
+207,0001214659-21-006644,HGEN,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921006644/0001214659-21-006644.txt
+208,0001171843-21-003578,CYTK,2021-05-17,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003578/0001171843-21-003578.txt
+209,0001410939-21-000016,ISEE,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1410939/000141093921000016/0001410939-21-000016.txt
+210,0000899923-21-000039,MYGN,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899923/000089992321000039/0000899923-21-000039.txt
+211,0001104659-21-083139,AKRO,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921083139/0001104659-21-083139.txt
+212,0001193125-21-162770,AADI|ARPO,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422142/000119312521162770/0001193125-21-162770.txt
+213,0001564590-21-027806,FMTX,2021-05-14,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1538927/000156459021027806/0001564590-21-027806.txt
+214,0001171843-21-003255,CYTK,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003255/0001171843-21-003255.txt
+215,0001193125-21-164670,MDGL,2021-05-18,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1157601/000119312521164670/0001193125-21-164670.txt
+216,0001558370-21-006569,IMGN,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/855654/000155837021006569/0001558370-21-006569.txt
+217,0001438533-21-000014,TVTX,2021-05-06,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1438533/000143853321000014/a2021q1_ex991.htm
+218,0001104659-21-062022,ICPT,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1270073/000110465921062022/0001104659-21-062022.txt
+219,0001714899-21-000050,DNLI,2021-05-03,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1714899/000171489921000050/ex991pressreleaseq12021.htm
+220,0001558370-21-005902,XNCR,2021-05-05,1,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1326732/000155837021005902/xncr-20210505xex99d1.htm
+221,0001564590-21-024964,CTMX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501989/000156459021024964/0001564590-21-024964.txt
+222,0001654954-21-005102,VTGN,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421005102/0001654954-21-005102.txt
+223,0001564590-21-024085,ACAD,2021-05-05,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1070494/000156459021024085/acad-ex991_6.htm
+224,0001104659-21-085816,BTAI,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1720893/000110465921085816/0001104659-21-085816.txt
+225,0001564590-21-019015,DTIL,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021019015/0001564590-21-019015.txt
+226,0001564590-21-021098,ALKS,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1520262/000156459021021098/0001564590-21-021098.txt
+227,0001193125-21-146627,KPTI,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1503802/000119312521146627/0001193125-21-146627.txt
+228,0001193125-21-138561,SELB,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1453687/000119312521138561/0001193125-21-138561.txt
+229,0001737287-21-000027,ALLO,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737287/000173728721000027/0001737287-21-000027.txt
+230,0001654954-21-006979,VTGN,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421006979/0001654954-21-006979.txt
+231,0001438533-21-000018,TVTX,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1438533/000143853321000018/0001438533-21-000018.txt
+232,0000875045-21-000018,BIIB,2021-04-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875045/000087504521000018/0000875045-21-000018.txt
+233,0001664710-21-000026,KROS,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000026/0001664710-21-000026.txt
+234,0001193125-21-152422,KRTX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1771917/000119312521152422/0001193125-21-152422.txt
+235,0001193125-21-155718,KRYS,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1711279/000119312521155718/0001193125-21-155718.txt
+236,0001171843-21-003046,CYTK,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003046/0001171843-21-003046.txt
+237,0001193125-21-137107,MDXG,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000119312521137107/0001193125-21-137107.txt
+238,0001399529-21-000069,DRNA,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1399529/000139952921000069/0001399529-21-000069.txt
+239,0001384101-21-000080,VCYT,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000138410121000080/0001384101-21-000080.txt
+240,0001193125-21-162826,AADI|ARPO,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422142/000119312521162826/0001193125-21-162826.txt
+241,0001104659-21-062388,IOVA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921062388/0001104659-21-062388.txt
+242,0001104659-21-077960,FOLD,2021-06-08,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1178879/000110465921077960/tm2119052d1_ex99-1.htm
+243,0001140361-21-015877,IONS,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/874015/000114036121015877/0001140361-21-015877.txt
+244,0001654954-21-004680,VTGN,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421004680/0001654954-21-004680.txt
+245,0001564590-21-017894,FGEN,2021-04-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021017894/0001564590-21-017894.txt
+246,0001564590-21-026535,PCVX,2021-05-11,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1649094/000156459021026535/0001564590-21-026535.txt
+247,0001193125-21-152675,MDGL,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1157601/000119312521152675/0001193125-21-152675.txt
+248,0000318154-21-000017,AMGN,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/318154/000031815421000017/0000318154-21-000017.txt
+249,0001171843-21-003939,CYTK,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003939/0001171843-21-003939.txt
+250,0001564590-21-026294,BEAM,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1745999/000156459021026294/0001564590-21-026294.txt
+251,0001104659-21-059581,FOLD,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1178879/000110465921059581/0001104659-21-059581.txt
+252,0001564590-21-025294,STRO,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1382101/000156459021025294/0001564590-21-025294.txt
+253,0001564590-21-028165,ALT,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326190/000156459021028165/0001564590-21-028165.txt
+254,0001171843-21-002261,CYTK,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321002261/0001171843-21-002261.txt
+255,0001558370-21-006248,CHRS,2021-05-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1512762/000155837021006248/0001558370-21-006248.txt
+256,0001564590-21-027559,FDMT,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1650648/000156459021027559/0001564590-21-027559.txt
+257,0001125345-21-000061,MGNX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1125345/000112534521000061/0001125345-21-000061.txt
+258,0001739614-21-000066,INBX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1739614/000173961421000066/0001739614-21-000066.txt
+259,0001193125-21-163719,INO,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1055726/000119312521163719/0001193125-21-163719.txt
+260,0001193125-21-114677,VIR,2021-04-13,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000119312521114677/d156659dex991.htm
+261,0001493152-21-011290,LCTX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/876343/000149315221011290/0001493152-21-011290.txt
+262,0001193125-21-153296,PBYI,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1401667/000119312521153296/0001193125-21-153296.txt
+263,0001564590-21-024536,NTLA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000156459021024536/0001564590-21-024536.txt
+264,0001564590-21-026037,ALLK,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021026037/0001564590-21-026037.txt
+265,0001193125-21-140487,CCXI,2021-04-29,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1340652/000119312521140487/0001193125-21-140487.txt
+266,0001558370-21-005788,PASG,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787297/000155837021005788/0001558370-21-005788.txt
+267,0000875320-21-000012,VRTX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875320/000087532021000012/0000875320-21-000012.txt
+268,0001564590-21-027211,DTIL,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021027211/0001564590-21-027211.txt
+269,0001193125-21-157019,RAPT,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1673772/000119312521157019/0001193125-21-157019.txt
+270,0001558370-21-005794,EDIT,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1650664/000155837021005794/0001558370-21-005794.txt
+271,0001193125-21-142486,ALKS,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1520262/000119312521142486/0001193125-21-142486.txt
+272,0001193125-21-170821,KPTI,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1503802/000119312521170821/0001193125-21-170821.txt
+273,0001664710-21-000043,KROS,2021-06-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000043/0001664710-21-000043.txt
+274,0001493152-21-014613,VBIV,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221014613/0001493152-21-014613.txt
+275,0001193125-21-187841,CLVS,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1466301/000119312521187841/0001193125-21-187841.txt
+276,0001171843-21-002966,BCRX,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321002966/0001171843-21-002966.txt
+277,0001104659-21-063173,QURE,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921063173/0001104659-21-063173.txt
+278,0001193125-21-167198,ALKS,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1520262/000119312521167198/0001193125-21-167198.txt
+279,0001664710-21-000034,KROS,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000034/0001664710-21-000034.txt
+280,0001104659-21-077405,ICPT,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1270073/000110465921077405/0001104659-21-077405.txt
+281,0001193125-21-179209,NRIX,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1549595/000119312521179209/0001193125-21-179209.txt
+282,0001689813-21-000104,BHVN,2021-06-29,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000104/0001689813-21-000104.txt
+283,0001367644-21-000053,EBS,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000053/0001367644-21-000053.txt
+284,0001104659-21-051455,NVAX,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921051455/0001104659-21-051455.txt
+285,0001193125-21-189023,IBRX|NK,2021-06-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521189023/0001193125-21-189023.txt
+286,0001104659-21-070459,RIGL,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1034842/000110465921070459/0001104659-21-070459.txt
+287,0001564590-21-018690,NRIX,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1549595/000156459021018690/0001564590-21-018690.txt
+288,0001193125-21-204744,IGMS,2021-06-30,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1496323/000119312521204744/d132906d8k.htm
+289,0001193125-21-167279,MCRB,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1609809/000119312521167279/0001193125-21-167279.txt
+290,0001193125-21-155518,NRIX,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1549595/000119312521155518/0001193125-21-155518.txt
+291,0001104659-21-055584,CMRX,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1117480/000110465921055584/0001104659-21-055584.txt
+292,0001628280-21-008872,ESPR,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434868/000162828021008872/0001628280-21-008872.txt
+293,0001564590-21-024089,SANA,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1770121/000156459021024089/0001564590-21-024089.txt
+294,0001485003-21-000085,SESN,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000085/0001485003-21-000085.txt
+295,0001193125-21-128984,GTHX,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1560241/000119312521128984/0001193125-21-128984.txt
+296,0001193125-21-103255,BEAM,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1745999/000119312521103255/0001193125-21-103255.txt
+297,0001104659-21-085488,YMAB,2021-06-25,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921085488/tm2120495d2_ex99-1.htm
+298,0001104659-21-082296,MRSN,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1442836/000110465921082296/0001104659-21-082296.txt
+299,0001193125-21-130234,HARP,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1708493/000119312521130234/0001193125-21-130234.txt
+300,0001193125-21-186747,STOK,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1623526/000119312521186747/0001193125-21-186747.txt
+301,0001171843-21-003463,BCEL,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1532346/000117184321003463/0001171843-21-003463.txt
+302,0001171843-21-003792,BCRX,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321003792/0001171843-21-003792.txt
+303,0001193125-21-157083,ORGO,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1661181/000119312521157083/0001193125-21-157083.txt
+304,0001741830-21-000027,KRON,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1741830/000174183021000027/0001741830-21-000027.txt
+305,0001664710-21-000024,KROS,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000024/0001664710-21-000024.txt
+306,0001104659-21-073209,INCY,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/879169/000110465921073209/0001104659-21-073209.txt
+307,0001104659-21-085696,CMRX,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1117480/000110465921085696/0001104659-21-085696.txt
+308,0001564590-21-023636,LNSR,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1320350/000156459021023636/0001564590-21-023636.txt
+309,0001140361-21-019889,MYOV,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679082/000114036121019889/0001140361-21-019889.txt
+310,0001564590-21-030456,DMTK,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1651944/000156459021030456/0001564590-21-030456.txt
+311,0001564590-21-031175,KZR,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1645666/000156459021031175/0001564590-21-031175.txt
+312,0001193125-21-182386,AADI|ARPO,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422142/000119312521182386/0001193125-21-182386.txt
+313,0001140361-21-014806,ADVM,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000114036121014806/0001140361-21-014806.txt
+314,0001728117-21-000071,GOSS,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1728117/000172811721000071/0001728117-21-000071.txt
+315,0001193125-21-192160,RAPT,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1673772/000119312521192160/0001193125-21-192160.txt
+316,0001193125-21-175288,ORGO,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1661181/000119312521175288/0001193125-21-175288.txt
+317,0001557142-21-000037,KDMN,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1557142/000155714221000037/0001557142-21-000037.txt
+318,0001564590-21-026988,MNKD,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899460/000156459021026988/0001564590-21-026988.txt
+319,0001140361-21-021780,INSM,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1104506/000114036121021780/0001140361-21-021780.txt
+320,0001493152-21-014503,LCTX,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/876343/000149315221014503/0001493152-21-014503.txt
+321,0001104659-21-084835,EGRX,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/827871/000110465921084835/0001104659-21-084835.txt
+322,0001376339-21-000039,MDXG,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000137633921000039/0001376339-21-000039.txt
+323,0001558370-21-008523,TGTX,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001316/000155837021008523/0001558370-21-008523.txt
+324,0001564590-21-031861,ALLK,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021031861/0001564590-21-031861.txt
+325,0001564590-21-018899,STRO,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1382101/000156459021018899/0001564590-21-018899.txt
+326,0001193125-21-169241,AGIO,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521169241/0001193125-21-169241.txt
+327,0001193125-21-107069,PMVP,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1699382/000119312521107069/0001193125-21-107069.txt
+328,0001104659-21-063503,REPL,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921063503/0001104659-21-063503.txt
+329,0001193125-21-195380,CTMX,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501989/000119312521195380/0001193125-21-195380.txt
+330,0001140361-21-021716,RCKT,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1281895/000114036121021716/0001140361-21-021716.txt
+331,0000950170-21-000032,RARE,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000032/0000950170-21-000032.txt
+332,0001564590-21-030018,DVAX,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021030018/0001564590-21-030018.txt
+333,0001104659-21-059683,EGRX,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/827871/000110465921059683/0001104659-21-059683.txt
+334,0001564590-21-029622,TPTX,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021029622/0001564590-21-029622.txt
+335,0001193125-21-182056,KURA,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422143/000119312521182056/0001193125-21-182056.txt
+336,0001104659-21-086855,VCEL,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/887359/000110465921086855/0001104659-21-086855.txt
+337,0001193125-21-106332,NVTA,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521106332/0001193125-21-106332.txt
+338,0001214659-21-003914,HGEN,2021-04-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921003914/0001214659-21-003914.txt
+339,0001193125-21-145158,TCRR,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1750019/000119312521145158/0001193125-21-145158.txt
+340,0001689813-21-000092,BHVN,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000092/0001689813-21-000092.txt
+341,0001193125-21-185455,VCYT,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000119312521185455/0001193125-21-185455.txt
+342,0001564590-21-034892,TPTX,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021034892/0001564590-21-034892.txt
+343,0001564590-21-031601,SRPT,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/873303/000156459021031601/0001564590-21-031601.txt
+344,0001193125-21-117878,BBIO,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1743881/000119312521117878/0001193125-21-117878.txt
+345,0001564590-21-033349,HRTX,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/818033/000156459021033349/0001564590-21-033349.txt
+346,0001376339-21-000085,MDXG,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000137633921000085/0001376339-21-000085.txt
+347,0001193125-21-192108,ARWR,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/879407/000119312521192108/0001193125-21-192108.txt
+348,0001280600-21-000030,XLRN,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000030/0001280600-21-000030.txt
+349,0001628280-21-009179,ARDX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1437402/000162828021009179/0001628280-21-009179.txt
+350,0001558370-21-007577,VSTM,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1526119/000155837021007577/0001558370-21-007577.txt
+351,0000939767-21-000057,EXEL,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/939767/000093976721000057/0000939767-21-000057.txt
+352,0001193125-21-181285,RAPT,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1673772/000119312521181285/0001193125-21-181285.txt
+353,0001193125-21-193248,RNA,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1599901/000119312521193248/0001193125-21-193248.txt
+354,0001485003-21-000129,SESN,2021-06-04,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000129/0001485003-21-000129.txt
+355,0000950103-21-008832,PGEN,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1356090/000095010321008832/0000950103-21-008832.txt
+356,0001564590-21-028401,ANNX,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1528115/000156459021028401/0001564590-21-028401.txt
+357,0001680367-21-000013,STTK,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1680367/000168036721000013/0001680367-21-000013.txt
+358,0001140361-21-017956,MYOV,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679082/000114036121017956/0001140361-21-017956.txt
+359,0001628280-21-013041,ESPR,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434868/000162828021013041/0001628280-21-013041.txt
+360,0001104659-21-057776,NVAX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921057776/0001104659-21-057776.txt
+361,0001193125-21-195234,VERV,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1840574/000119312521195234/0001193125-21-195234.txt
+362,0001004878-21-000049,CVM,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/725363/000100487821000049/0001004878-21-000049.txt
+363,0001104659-21-082678,PTGX,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1377121/000110465921082678/0001104659-21-082678.txt
+364,0001193125-21-140463,MRNA,2021-04-29,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1682852/000119312521140463/d171743d8k.htm
+365,0001193125-21-153304,ZIOP,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1107421/000119312521153304/0001193125-21-153304.txt
+366,0001104659-21-077283,OCGN,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000110465921077283/0001104659-21-077283.txt
+367,0001193125-21-181469,CPRX,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1369568/000119312521181469/0001193125-21-181469.txt
+368,0001193125-21-142193,RVMD,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1628171/000119312521142193/0001193125-21-142193.txt
+369,0001368148-21-000083,ATHX,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1368148/000136814821000083/0001368148-21-000083.txt
+370,0001124140-21-000042,EXAS,2021-05-03,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1124140/000112414021000042/exas-20210427.htm
+371,0001104659-21-075418,VCEL,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/887359/000110465921075418/0001104659-21-075418.txt
+372,0001564590-21-018019,KDNY,2021-04-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1435049/000156459021018019/0001564590-21-018019.txt
+373,0001104659-21-054506,RYTM,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1649904/000110465921054506/0001104659-21-054506.txt
+374,0001564590-21-017322,DMTK,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1651944/000156459021017322/0001564590-21-017322.txt
+375,0001104659-21-068911,PASG,2021-05-18,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787297/000110465921068911/0001104659-21-068911.txt
+376,0001193125-21-165773,AMTI,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1801777/000119312521165773/0001193125-21-165773.txt
+377,0001193125-21-169206,VIR,2021-05-21,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000119312521169206/0001193125-21-169206.txt
+378,0001485003-21-000132,SESN,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000132/0001485003-21-000132.txt
+379,0001564590-21-033400,STRO,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1382101/000156459021033400/0001564590-21-033400.txt
+380,0001193125-21-193522,CRTX,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662774/000119312521193522/0001193125-21-193522.txt
+381,0001564590-21-017842,DTIL,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021017842/0001564590-21-017842.txt
+382,0001104659-21-081456,BCEL,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1532346/000110465921081456/0001104659-21-081456.txt
+383,0001564590-21-027561,RLAY,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1812364/000156459021027561/0001564590-21-027561.txt
+384,0001193125-21-113304,ALNY,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1178670/000119312521113304/0001193125-21-113304.txt
+385,0001558370-21-008121,EDIT,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1650664/000155837021008121/0001558370-21-008121.txt
+386,0001193125-21-184402,FATE,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434316/000119312521184402/0001193125-21-184402.txt
+387,0001193125-21-189502,ITOS,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1808865/000119312521189502/0001193125-21-189502.txt
+388,0001193125-21-179289,NLTX,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1404644/000119312521179289/0001193125-21-179289.txt
+389,0001564590-21-026990,KDNY,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1435049/000156459021026990/0001564590-21-026990.txt
+390,0001376339-21-000019,MDXG,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000137633921000019/0001376339-21-000019.txt
+391,0001104659-21-057713,VCEL,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/887359/000110465921057713/0001104659-21-057713.txt
+392,0001193125-21-180005,CNST,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434418/000119312521180005/0001193125-21-180005.txt
+393,0001104659-21-052229,ABBV,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1551152/000110465921052229/0001104659-21-052229.txt
+394,0001193125-21-110263,NVTA,2021-04-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521110263/0001193125-21-110263.txt
+395,0001193125-21-118557,AMGN,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/318154/000119312521118557/0001193125-21-118557.txt
+396,0001501134-21-000025,NVTA,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000150113421000025/0001501134-21-000025.txt
+397,0001683168-21-001445,CDMO,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/704562/000168316821001445/0001683168-21-001445.txt
+398,0001104659-21-082035,REGN,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/872589/000110465921082035/0001104659-21-082035.txt
+399,0001193125-21-193199,FGEN,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000119312521193199/0001193125-21-193199.txt
+400,0001193125-21-177916,MRTX,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1576263/000119312521177916/0001193125-21-177916.txt
+401,0001564590-21-031941,TPTX,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021031941/0001564590-21-031941.txt
+402,0001193125-21-178807,BMRN,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1048477/000119312521178807/0001193125-21-178807.txt
+403,0001193125-21-122898,TBIO,2021-04-20,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1693415/000119312521122898/d176780d8k.htm
+404,0001193125-21-160554,ZIOP,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1107421/000119312521160554/0001193125-21-160554.txt
+405,0001564590-21-023329,ATRA,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1604464/000156459021023329/0001564590-21-023329.txt
+406,0001193125-21-111091,ZIOP,2021-04-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1107421/000119312521111091/0001193125-21-111091.txt
+407,0001564590-21-018399,NTLA,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000156459021018399/0001564590-21-018399.txt
+408,0001564590-21-032772,CUE,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1645460/000156459021032772/0001564590-21-032772.txt
+409,0001564590-21-024099,RGNX,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590877/000156459021024099/0001564590-21-024099.txt
+410,0001564590-21-033029,ALXO,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1810182/000156459021033029/0001564590-21-033029.txt
+411,0001214659-21-006756,HGEN,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293310/000121465921006756/0001214659-21-006756.txt
+412,0001384101-21-000088,VCYT,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000138410121000088/0001384101-21-000088.txt
+413,0001104659-21-053845,QURE,2021-04-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921053845/0001104659-21-053845.txt
+414,0000944809-21-000040,OPK,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000040/0000944809-21-000040.txt
+415,0001193125-21-202180,EPZM,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1571498/000119312521202180/0001193125-21-202180.txt
+416,0000950170-21-000408,RARE,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000408/0000950170-21-000408.txt
+417,0001193125-21-156223,RVMD,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1628171/000119312521156223/0001193125-21-156223.txt
+418,0001171843-21-003416,BCRX,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321003416/0001171843-21-003416.txt
+419,0001193125-21-146624,KPTI,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1503802/000119312521146624/0001193125-21-146624.txt
+420,0001159036-21-000026,HALO,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1159036/000115903621000026/0001159036-21-000026.txt
+421,0001193125-21-169242,ZIOP,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1107421/000119312521169242/0001193125-21-169242.txt
+422,0001104659-21-084116,BDTX,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1701541/000110465921084116/0001104659-21-084116.txt
+423,0001104659-21-085738,UTHR,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921085738/0001104659-21-085738.txt
+424,0001193125-21-107558,AGEN,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1098972/000119312521107558/0001193125-21-107558.txt
+425,0001731122-21-001090,AVXL,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1314052/000173112221001090/0001731122-21-001090.txt
+426,0001664710-21-000037,KROS,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000037/0001664710-21-000037.txt
+427,0001193125-21-184764,KOD,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1468748/000119312521184764/0001193125-21-184764.txt
+428,0001558370-21-008015,BPMC,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597264/000155837021008015/0001558370-21-008015.txt
+429,0001104659-21-054582,IOVA,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921054582/0001104659-21-054582.txt
+430,0001564590-21-029389,ALLK,2021-05-24,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021029389/0001564590-21-029389.txt
+431,0001193125-21-172375,ALVR,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1754068/000119312521172375/0001193125-21-172375.txt
+432,0001564590-21-027241,HRTX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/818033/000156459021027241/0001564590-21-027241.txt
+433,0001293971-21-000032,BLUE,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000032/0001293971-21-000032.txt
+434,0001104659-21-082585,CLDX,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/744218/000110465921082585/0001104659-21-082585.txt
+435,0001564590-21-032270,KDNY,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1435049/000156459021032270/0001564590-21-032270.txt
+436,0001559053-21-000022,PRTA,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000155905321000022/0001559053-21-000022.txt
+437,0000831547-21-000048,SPPI,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/831547/000083154721000048/0000831547-21-000048.txt
+438,0001399529-21-000095,DRNA,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1399529/000139952921000095/0001399529-21-000095.txt
+439,0001171843-21-004469,ANIK,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/898437/000117184321004469/0001171843-21-004469.txt
+440,0001628280-21-009288,ADVM,2021-05-06,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000162828021009288/exhibit991_5621pressrelease.htm
+441,0001171843-21-003749,KRON,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1741830/000117184321003749/0001171843-21-003749.txt
+442,0001564590-21-027524,TPTX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021027524/0001564590-21-027524.txt
+443,0000950170-21-000388,RARE,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000388/0000950170-21-000388.txt
+444,0001171843-21-002973,CYTK,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321002973/0001171843-21-002973.txt
+445,0001104659-21-065535,RUBY,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1709401/000110465921065535/0001104659-21-065535.txt
+446,0001217234-21-000092,CDNA,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1217234/000121723421000092/0001217234-21-000092.txt
+447,0001367644-21-000068,EBS,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000068/0001367644-21-000068.txt
+448,0001193125-21-196269,BBIO,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1743881/000119312521196269/0001193125-21-196269.txt
+449,0001193125-21-155033,RARE,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000119312521155033/0001193125-21-155033.txt
+450,0001104659-21-061404,REPL,2021-05-05,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921061404/0001104659-21-061404.txt
+451,0001193125-21-152479,ATNX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1300699/000119312521152479/0001193125-21-152479.txt
+452,0001564590-21-030428,FGEN,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021030428/0001564590-21-030428.txt
+453,0001104659-21-065578,YMAB,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921065578/0001104659-21-065578.txt
+454,0001104659-21-080826,YMAB,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921080826/0001104659-21-080826.txt
+455,0001437749-21-015258,VXRT,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/72444/000143774921015258/0001437749-21-015258.txt
+456,0001628280-21-011363,SGMO,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001233/000162828021011363/0001628280-21-011363.txt
+457,0001628280-21-008871,SGMO,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001233/000162828021008871/0001628280-21-008871.txt
+458,0001104659-21-048721,MRSN,2021-04-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1442836/000110465921048721/0001104659-21-048721.txt
+459,0001193125-21-202149,CPRX,2021-06-28,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1369568/000119312521202149/d159690dex991.htm
+460,0001564590-21-024963,KURA,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422143/000156459021024963/0001564590-21-024963.txt
+461,0001104659-21-054943,QURE,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921054943/0001104659-21-054943.txt
+462,0001193125-21-166689,SGEN,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1060736/000119312521166689/0001193125-21-166689.txt
+463,0001564590-21-031853,DTIL,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021031853/0001564590-21-031853.txt
+464,0001564590-21-034591,KURA,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422143/000156459021034591/0001564590-21-034591.txt
+465,0001193125-21-166624,RNA,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1599901/000119312521166624/0001193125-21-166624.txt
+466,0001679363-21-000021,MORF,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679363/000167936321000021/0001679363-21-000021.txt
+467,0001159036-21-000037,HALO,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1159036/000115903621000037/0001159036-21-000037.txt
+468,0001140361-21-014547,RCKT,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1281895/000114036121014547/0001140361-21-014547.txt
+469,0001104659-21-065206,KNSA,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1730430/000110465921065206/0001104659-21-065206.txt
+470,0001060736-21-000018,SGEN,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1060736/000106073621000018/0001060736-21-000018.txt
+471,0001104659-21-084477,YMAB,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921084477/0001104659-21-084477.txt
+472,0001367644-21-000083,EBS,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000083/0001367644-21-000083.txt
+473,0001193125-21-177943,BMRN,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1048477/000119312521177943/0001193125-21-177943.txt
+474,0001193125-21-195033,MCRB,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1609809/000119312521195033/0001193125-21-195033.txt
+475,0001104659-21-085176,NVAX,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921085176/0001104659-21-085176.txt
+476,0001370053-21-000049,ANAB,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1370053/000137005321000049/0001370053-21-000049.txt
+477,0001193805-21-000923,ARCT,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1768224/000119380521000923/0001193805-21-000923.txt
+478,0001140361-21-017121,INSM,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1104506/000114036121017121/0001140361-21-017121.txt
+479,0001104659-21-049367,REPL,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921049367/0001104659-21-049367.txt
+480,0001193125-21-186845,ATRA,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1604464/000119312521186845/0001193125-21-186845.txt
+481,0000831547-21-000044,SPPI,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/831547/000083154721000044/0000831547-21-000044.txt
+482,0001104659-21-083496,ALBO,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1322505/000110465921083496/0001104659-21-083496.txt
+483,0001347178-21-000021,VNDA,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1347178/000134717821000021/0001347178-21-000021.txt
+484,0001193125-21-107652,AGIO,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521107652/0001193125-21-107652.txt
+485,0001564590-21-029335,VKTX,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1607678/000156459021029335/0001564590-21-029335.txt
+486,0001193125-21-152379,GRTS,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1656634/000119312521152379/0001193125-21-152379.txt
+487,0001564590-21-030016,ALLK,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021030016/0001564590-21-030016.txt
+488,0001140361-21-018851,MYOV,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1679082/000114036121018851/0001140361-21-018851.txt
+489,0000875320-21-000020,VRTX,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875320/000087532021000020/0000875320-21-000020.txt
+490,0001104659-21-071161,SWTX,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1773427/000110465921071161/0001104659-21-071161.txt
+491,0001104659-21-075372,SRNE,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/850261/000110465921075372/0001104659-21-075372.txt
+492,0001654954-21-004643,VTGN,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421004643/0001654954-21-004643.txt
+493,0001367644-21-000059,EBS,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000059/0001367644-21-000059.txt
+494,0001193125-21-123764,RXRX,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1601830/000119312521123764/0001193125-21-123764.txt
+495,0001193125-21-130221,MNKD,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899460/000119312521130221/0001193125-21-130221.txt
+496,0001493152-21-013780,VBIV,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221013780/0001493152-21-013780.txt
+497,0001384101-21-000064,VCYT,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000138410121000064/0001384101-21-000064.txt
+498,0001104659-21-082609,IMGN,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/855654/000110465921082609/0001104659-21-082609.txt
+499,0001564590-21-017841,FGEN,2021-04-06,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021017841/0001564590-21-017841.txt
+500,0001193125-21-171623,MNKD,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899460/000119312521171623/0001193125-21-171623.txt
+501,0001104659-21-077276,UTHR,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921077276/0001104659-21-077276.txt
+502,0001193125-21-197924,KPTI,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1503802/000119312521197924/0001193125-21-197924.txt
+503,0001728117-21-000037,GOSS,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1728117/000172811721000037/0001728117-21-000037.txt
+504,0001628280-21-009911,NLTX,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1404644/000162828021009911/0001628280-21-009911.txt
+505,0001104659-21-055624,YMAB,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921055624/0001104659-21-055624.txt
+506,0001564590-21-035225,KALV,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1348911/000156459021035225/0001564590-21-035225.txt
+507,0001564590-21-029069,FDMT,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1650648/000156459021029069/0001564590-21-029069.txt
+508,0001493152-21-012418,VBIV,2021-05-21,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221012418/ex99-1.htm
+509,0001628280-21-009328,MRTX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1576263/000162828021009328/0001628280-21-009328.txt
+510,0001689548-21-000065,PRAX,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000168954821000065/0001689548-21-000065.txt
+511,0001104659-21-081215,NVAX,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921081215/0001104659-21-081215.txt
+512,0000950170-21-000281,RARE,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000281/0000950170-21-000281.txt
+513,0001628280-21-012044,TVTX,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1438533/000162828021012044/0001628280-21-012044.txt
+514,0001376339-21-000067,MDXG,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000137633921000067/0001376339-21-000067.txt
+515,0001376339-21-000083,MDXG,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000137633921000083/0001376339-21-000083.txt
+516,0001193125-21-103380,IBRX|NK,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521103380/0001193125-21-103380.txt
+517,0001558370-21-008651,XNCR,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326732/000155837021008651/0001558370-21-008651.txt
+518,0001564590-21-032771,IDYA,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1676725/000156459021032771/0001564590-21-032771.txt
+519,0001104659-21-049142,YMAB,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921049142/0001104659-21-049142.txt
+520,0001193125-21-195007,AGIO,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521195007/0001193125-21-195007.txt
+521,0001193125-21-195225,FREQ,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1703647/000119312521195225/0001193125-21-195225.txt
+522,0001104659-21-063956,MRSN,2021-05-10,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1442836/000110465921063956/0001104659-21-063956.txt
+523,0001140361-21-015744,ALXN,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899866/000114036121015744/0001140361-21-015744.txt
+524,0001564590-21-027526,DMTK,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1651944/000156459021027526/0001564590-21-027526.txt
+525,0001628280-21-006707,CRDF,2021-04-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021006707/0001628280-21-006707.txt
+526,0001104659-21-063958,ABBV,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1551152/000110465921063958/0001104659-21-063958.txt
+527,0001564590-21-028921,LNSR,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1320350/000156459021028921/0001564590-21-028921.txt
+528,0001564590-21-033436,KDNY,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1435049/000156459021033436/0001564590-21-033436.txt
+529,0001485003-21-000114,SESN,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000114/0001485003-21-000114.txt
+530,0001104659-21-080770,BTAI,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1720893/000110465921080770/0001104659-21-080770.txt
+531,0001104659-21-063504,EGRX,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/827871/000110465921063504/0001104659-21-063504.txt
+532,0001193125-21-124683,CERE,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1805387/000119312521124683/0001193125-21-124683.txt
+533,0001104659-21-075738,AKRO,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921075738/0001104659-21-075738.txt
+534,0001193125-21-188305,NVTA,2021-06-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521188305/0001193125-21-188305.txt
+535,0001193125-21-176935,IBRX|NK,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521176935/0001193125-21-176935.txt
+536,0001193125-21-176949,PRTA,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000119312521176949/0001193125-21-176949.txt
+537,0001368148-21-000051,ATHX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1368148/000136814821000051/0001368148-21-000051.txt
+538,0001564590-21-017808,DVAX,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021017808/0001564590-21-017808.txt
+539,0001193125-21-181295,PCVX,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1649094/000119312521181295/0001193125-21-181295.txt
+540,0001193125-21-169325,ALNY,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1178670/000119312521169325/0001193125-21-169325.txt
+541,0001564590-21-033357,NTLA,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000156459021033357/0001564590-21-033357.txt
+542,0001485003-21-000072,SESN,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000072/0001485003-21-000072.txt
+543,0000939767-21-000068,EXEL,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/939767/000093976721000068/0000939767-21-000068.txt
+544,0001493152-21-013302,VBIV,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221013302/0001493152-21-013302.txt
+545,0001193125-21-124890,ALDX,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1341235/000119312521124890/0001193125-21-124890.txt
+546,0001193125-21-200463,SGEN,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1060736/000119312521200463/0001193125-21-200463.txt
+547,0001564590-21-030041,CCCC,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021030041/0001564590-21-030041.txt
+548,0001689813-21-000072,BHVN,2021-04-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000072/0001689813-21-000072.txt
+549,0001193125-21-103232,ALT,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326190/000119312521103232/0001193125-21-103232.txt
+550,0000875045-21-000032,BIIB,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875045/000087504521000032/0000875045-21-000032.txt
+551,0001689813-21-000068,BHVN,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000068/0001689813-21-000068.txt
+552,0001193125-21-177692,AKBA,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1517022/000119312521177692/0001193125-21-177692.txt
+553,0001125345-21-000082,MGNX,2021-05-18,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1125345/000112534521000082/mgnx-20210513.htm
+554,0001725160-21-000141,ZNTL,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1725160/000172516021000141/0001725160-21-000141.txt
+555,0001193125-21-195077,NRIX,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1549595/000119312521195077/0001193125-21-195077.txt
+556,0001117480-21-000015,CMRX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1117480/000111748021000015/0001117480-21-000015.txt
+557,0001193125-21-187781,SAGE,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597553/000119312521187781/0001193125-21-187781.txt
+558,0001564590-21-031969,FGEN,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021031969/0001564590-21-031969.txt
+559,0001347178-21-000013,VNDA,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1347178/000134717821000013/0001347178-21-000013.txt
+560,0001140361-21-017123,ALXN,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899866/000114036121017123/0001140361-21-017123.txt
+561,0001558370-21-007852,PASG,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787297/000155837021007852/0001558370-21-007852.txt
+562,0001104659-21-076752,YMAB,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921076752/0001104659-21-076752.txt
+563,0001193125-21-194456,MDGL,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1157601/000119312521194456/0001193125-21-194456.txt
+564,0001564590-21-031858,CCCC,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021031858/0001564590-21-031858.txt
+565,0001171843-21-003496,CYTK,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1061983/000117184321003496/0001171843-21-003496.txt
+566,0001193125-21-204725,APLS,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1492422/000119312521204725/0001193125-21-204725.txt
+567,0001493152-21-012317,VBIV,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221012317/0001493152-21-012317.txt
+568,0001104659-21-046346,SRNE,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/850261/000110465921046346/0001104659-21-046346.txt
+569,0001104659-21-073241,ICPT,2021-05-27,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1270073/000110465921073241/tm2117796d1_8k.htm
+570,0001193125-21-192308,MNKD,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899460/000119312521192308/0001193125-21-192308.txt
+571,0001193125-21-195038,GTHX,2021-06-21,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1560241/000119312521195038/d149773dex991.htm
+572,0001564590-21-033633,CCCC,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021033633/0001564590-21-033633.txt
+573,0001564590-21-033473,GRTS,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1656634/000156459021033473/0001564590-21-033473.txt
+574,0001140361-21-017155,INSM,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1104506/000114036121017155/0001140361-21-017155.txt
+575,0001564590-21-018686,FLXN,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1419600/000156459021018686/0001564590-21-018686.txt
+576,0001485003-21-000104,SESN,2021-05-10,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000104/0001485003-21-000104.txt
+577,0001193125-21-179839,CRIS,2021-06-02,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1108205/000119312521179839/d184924dex991.htm
+578,0001558370-21-008207,GBIO,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1733294/000155837021008207/0001558370-21-008207.txt
+579,0001564590-21-029509,BEAM,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1745999/000156459021029509/0001564590-21-029509.txt
+580,0001368148-21-000059,ATHX,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1368148/000136814821000059/0001368148-21-000059.txt
+581,0001654954-21-007358,CVM,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/725363/000165495421007358/0001654954-21-007358.txt
+582,0001564590-21-032654,BEAM,2021-06-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1745999/000156459021032654/0001564590-21-032654.txt
+583,0001628280-21-013021,CRDF,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021013021/0001628280-21-013021.txt
+584,0001193125-21-199618,ATHX,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1368148/000119312521199618/0001193125-21-199618.txt
+585,0001564590-21-026111,ALLK,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021026111/0001564590-21-026111.txt
+586,0001564590-21-024928,CRNX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1658247/000156459021024928/0001564590-21-024928.txt
+587,0001564590-21-029533,KURA,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422143/000156459021029533/0001564590-21-029533.txt
+588,0001564590-21-030439,DTIL,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021030439/0001564590-21-030439.txt
+589,0001193125-21-105197,AGIO,2021-04-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1439222/000119312521105197/0001193125-21-105197.txt
+590,0001104659-21-051098,TWST,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1581280/000110465921051098/0001104659-21-051098.txt
+591,0001193125-21-195229,FMTX,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1538927/000119312521195229/0001193125-21-195229.txt
+592,0001493152-21-009474,LCTX,2021-04-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/876343/000149315221009474/0001493152-21-009474.txt
+593,0001564590-21-028069,FGEN,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021028069/0001564590-21-028069.txt
+594,0001193125-21-104183,AADI|ARPO,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422142/000119312521104183/0001193125-21-104183.txt
+595,0001564590-21-035218,KZR,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1645666/000156459021035218/0001564590-21-035218.txt
+596,0001193125-21-126681,IBRX|NK,2021-04-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521126681/0001193125-21-126681.txt
+597,0001370053-21-000025,ANAB,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1370053/000137005321000025/0001370053-21-000025.txt
+598,0001564590-21-022516,CCCC,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021022516/0001564590-21-022516.txt
+599,0001193125-21-151729,GTHX,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1560241/000119312521151729/0001193125-21-151729.txt
+600,0001193125-21-118566,FPRX,2021-04-16,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1175505/000119312521118566/d153048d8k.htm
+601,0001493152-21-013935,VBIV,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221013935/0001493152-21-013935.txt
+602,0001193125-21-198782,ACAD,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1070494/000119312521198782/0001193125-21-198782.txt
+603,0001564590-21-034021,CRNX,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1658247/000156459021034021/0001564590-21-034021.txt
+604,0001564590-21-029327,RDUS,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1428522/000156459021029327/0001564590-21-029327.txt
+605,0001171843-21-004301,GBT,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1629137/000117184321004301/0001171843-21-004301.txt
+606,0001438533-21-000021,TVTX,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1438533/000143853321000021/0001438533-21-000021.txt
+607,0001564590-21-030940,ALKS,2021-06-01,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1520262/000156459021030940/0001564590-21-030940.txt
+608,0001601830-21-000006,RXRX,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1601830/000160183021000006/0001601830-21-000006.txt
+609,0001564590-21-033732,NTLA,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000156459021033732/0001564590-21-033732.txt
+610,0001104659-21-074317,PTGX,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1377121/000110465921074317/0001104659-21-074317.txt
+611,0001493152-21-009325,VBIV,2021-04-21,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221009325/ex99-1.htm
+612,0001558370-21-007333,BPMC,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597264/000155837021007333/0001558370-21-007333.txt
+613,0001193125-21-192900,RCEL,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1762303/000119312521192900/0001193125-21-192900.txt
+614,0001564590-21-028867,RLAY,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1812364/000156459021028867/0001564590-21-028867.txt
+615,0001104659-21-080846,IOVA,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921080846/0001104659-21-080846.txt
+616,0001193125-21-193252,KYMR,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1815442/000119312521193252/0001193125-21-193252.txt
+617,0001193125-21-155701,AKBA,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1517022/000119312521155701/0001193125-21-155701.txt
+618,0001104659-21-052874,REPL,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737953/000110465921052874/0001104659-21-052874.txt
+619,0001564590-21-031957,RGNX,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590877/000156459021031957/0001564590-21-031957.txt
+620,0001714899-21-000058,DNLI,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1714899/000171489921000058/0001714899-21-000058.txt
+621,0001564590-21-029081,CCCC,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021029081/0001564590-21-029081.txt
+622,0001193125-21-123689,MDXG,2021-04-21,0,random 40,outside holdings,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000119312521123689/d149033d8k.htm
+623,0001193125-21-163810,CLVS,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1466301/000119312521163810/0001193125-21-163810.txt
+624,0001564590-21-028255,KURA,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422143/000156459021028255/0001564590-21-028255.txt
+625,0001140361-21-014142,ADVM,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000114036121014142/0001140361-21-014142.txt
+626,0001564590-21-030019,TPTX,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021030019/0001564590-21-030019.txt
+627,0001140361-21-017317,ADVM,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000114036121017317/0001140361-21-017317.txt
+628,0001741830-21-000031,KRON,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1741830/000174183021000031/0001741830-21-000031.txt
+629,0001293971-21-000053,BLUE,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000053/0001293971-21-000053.txt
+630,0000939767-21-000046,EXEL,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/939767/000093976721000046/0000939767-21-000046.txt
+631,0001193125-21-171020,VIR,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1706431/000119312521171020/0001193125-21-171020.txt
+632,0001104659-21-064039,QURE,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921064039/0001104659-21-064039.txt
+633,0001628280-21-007598,ESPR,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434868/000162828021007598/0001628280-21-007598.txt
+634,0001104659-21-080758,RYTM,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1649904/000110465921080758/0001104659-21-080758.txt
+635,0001564590-21-031856,KALV,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1348911/000156459021031856/0001564590-21-031856.txt
+636,0001485003-21-000092,SESN,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000092/0001485003-21-000092.txt
+637,0001564590-21-034323,NTLA,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1652130/000156459021034323/0001564590-21-034323.txt
+638,0001564590-21-019404,ALLK,2021-04-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1564824/000156459021019404/0001564590-21-019404.txt
+639,0001193125-21-192177,ITOS,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1808865/000119312521192177/0001193125-21-192177.txt
+640,0001193125-21-189498,FMTX,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1538927/000119312521189498/0001193125-21-189498.txt
+641,0001140361-21-011665,ADVM,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000114036121011665/0001140361-21-011665.txt
+642,0001070081-21-000020,PTCT,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1070081/000107008121000020/0001070081-21-000020.txt
+643,0001384101-21-000057,VCYT,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000138410121000057/0001384101-21-000057.txt
+644,0001558370-21-005447,ARDX,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1437402/000155837021005447/0001558370-21-005447.txt
+645,0001104659-21-051567,UTHR,2021-04-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921051567/0001104659-21-051567.txt
+646,0001564590-21-020541,RCUS,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1724521/000156459021020541/0001564590-21-020541.txt
+647,0001564590-21-027518,SNDX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1395937/000156459021027518/0001564590-21-027518.txt
+648,0000950103-21-008072,PGEN,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1356090/000095010321008072/0000950103-21-008072.txt
+649,0001564590-21-034630,FGEN,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021034630/0001564590-21-034630.txt
+650,0001193125-21-178533,NRIX,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1549595/000119312521178533/0001193125-21-178533.txt
+651,0001193125-21-178495,GRTS,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1656634/000119312521178495/0001193125-21-178495.txt
+652,0001104659-21-081694,UTHR,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921081694/0001104659-21-081694.txt
+653,0001564590-21-025722,KOD,2021-05-10,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1468748/000156459021025722/0001564590-21-025722.txt
+654,0001193125-21-161192,CGEM,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1789972/000119312521161192/0001193125-21-161192.txt
+655,0001493152-21-009625,VBIV,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221009625/0001493152-21-009625.txt
+656,0001104659-21-080496,FOLD,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1178879/000110465921080496/0001104659-21-080496.txt
+657,0001628280-21-012005,CRDF,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021012005/0001628280-21-012005.txt
+658,0001104659-21-076749,YMAB,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921076749/0001104659-21-076749.txt
+659,0001558370-21-008482,TGTX,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001316/000155837021008482/0001558370-21-008482.txt
+660,0001564590-21-032988,NKTX,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787400/000156459021032988/0001564590-21-032988.txt
+661,0001367644-21-000066,EBS,2021-04-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000066/0001367644-21-000066.txt
+662,0001104659-21-063995,NTRA,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1604821/000110465921063995/0001104659-21-063995.txt
+663,0001193125-21-177192,PRTA,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000119312521177192/0001193125-21-177192.txt
+664,0001564590-21-028385,ALXO,2021-05-17,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1810182/000156459021028385/alxo-ex991_6.htm
+665,0001104659-21-062137,CMRX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1117480/000110465921062137/0001104659-21-062137.txt
+666,0001564590-21-032786,ALKS,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1520262/000156459021032786/0001564590-21-032786.txt
+667,0001104659-21-076995,SRNE,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/850261/000110465921076995/0001104659-21-076995.txt
+668,0001193125-21-198985,PBYI,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1401667/000119312521198985/0001193125-21-198985.txt
+669,0001410939-21-000021,ISEE,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1410939/000141093921000021/0001410939-21-000021.txt
+670,0001104659-21-050159,OCGN,2021-04-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000110465921050159/0001104659-21-050159.txt
+671,0001628280-21-011340,ESPR,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434868/000162828021011340/0001628280-21-011340.txt
+672,0001193125-21-138442,PRAX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000119312521138442/0001193125-21-138442.txt
+673,0001564590-21-031965,RCUS,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1724521/000156459021031965/0001564590-21-031965.txt
+674,0001564590-21-020341,BEAM,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1745999/000156459021020341/0001564590-21-020341.txt
+675,0001193125-21-187887,STTK,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1680367/000119312521187887/0001193125-21-187887.txt
+676,0001193125-21-110225,CRNX,2021-04-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1658247/000119312521110225/0001193125-21-110225.txt
+677,0001140361-21-016824,ALXN,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899866/000114036121016824/0001140361-21-016824.txt
+678,0001664710-21-000031,KROS,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000031/0001664710-21-000031.txt
+679,0001193125-21-180041,CNST,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434418/000119312521180041/0001193125-21-180041.txt
+680,0001104659-21-066766,GILD,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882095/000110465921066766/0001104659-21-066766.txt
+681,0001104659-21-055164,OCGN,2021-04-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000110465921055164/0001104659-21-055164.txt
+682,0001193125-21-181932,RCEL,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1762303/000119312521181932/0001193125-21-181932.txt
+683,0001689548-21-000054,PRAX,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000168954821000054/0001689548-21-000054.txt
+684,0001104659-21-063935,BTAI,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1720893/000110465921063935/0001104659-21-063935.txt
+685,0001280600-21-000050,XLRN,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1280600/000128060021000050/0001280600-21-000050.txt
+686,0001564590-21-018692,TPTX,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1595893/000156459021018692/0001564590-21-018692.txt
+687,0001564590-21-029621,HRTX,2021-05-25,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/818033/000156459021029621/hrtx-8k_20210524.htm
+688,0001437749-21-009711,VXRT,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/72444/000143774921009711/0001437749-21-009711.txt
+689,0001104659-21-085199,IRWD,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1446847/000110465921085199/0001104659-21-085199.txt
+690,0001564590-21-032790,AVRO,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1681087/000156459021032790/0001564590-21-032790.txt
+691,0001104659-21-070577,QURE,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921070577/0001104659-21-070577.txt
+692,0001564590-21-034273,DVAX,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021034273/0001564590-21-034273.txt
+693,0001564590-21-030437,RLAY,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1812364/000156459021030437/0001564590-21-030437.txt
+694,0001564590-21-026979,DTIL,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021026979/0001564590-21-026979.txt
+695,0001564590-21-021117,NKTX,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787400/000156459021021117/0001564590-21-021117.txt
+696,0001193125-21-169360,MCRB,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1609809/000119312521169360/0001193125-21-169360.txt
+697,0001159036-21-000022,HALO,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1159036/000115903621000022/0001159036-21-000022.txt
+698,0001493152-21-010309,VBIV,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221010309/0001493152-21-010309.txt
+699,0001564590-21-019230,RCUS,2021-04-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1724521/000156459021019230/0001564590-21-019230.txt
+700,0001193125-21-113586,IONS,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/874015/000119312521113586/0001193125-21-113586.txt
+701,0001140361-21-015000,MGNX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1125345/000114036121015000/0001140361-21-015000.txt
+702,0001104659-21-077649,IRWD,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1446847/000110465921077649/0001104659-21-077649.txt
+703,0001193125-21-166678,AMGN,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/318154/000119312521166678/0001193125-21-166678.txt
+704,0001171843-21-004630,ANIK,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/898437/000117184321004630/0001171843-21-004630.txt
+705,0001628280-21-010013,MRTX,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1576263/000162828021010013/0001628280-21-010013.txt
+706,0001125345-21-000052,MGNX,2021-04-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1125345/000112534521000052/0001125345-21-000052.txt
+707,0001193125-21-165311,CRTX,2021-05-18,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662774/000119312521165311/0001193125-21-165311.txt
+708,0001104659-21-054486,OCGN,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1372299/000110465921054486/0001104659-21-054486.txt
+709,0001193125-21-200322,DCPH,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1654151/000119312521200322/0001193125-21-200322.txt
+710,0001485003-21-000081,SESN,2021-04-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000081/0001485003-21-000081.txt
+711,0001564590-21-023431,ALXO,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1810182/000156459021023431/0001564590-21-023431.txt
+712,0001193125-21-117841,FPRX,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1175505/000119312521117841/0001193125-21-117841.txt
+713,0001689813-21-000089,BHVN,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000089/0001689813-21-000089.txt
+714,0000914475-21-000026,NBIX,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/914475/000091447521000026/0000914475-21-000026.txt
+715,0001193125-21-184010,PMVP,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1699382/000119312521184010/0001193125-21-184010.txt
+716,0000939767-21-000069,EXEL,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/939767/000093976721000069/0000939767-21-000069.txt
+717,0001193125-21-192180,TBIO,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1693415/000119312521192180/0001193125-21-192180.txt
+718,0000944809-21-000042,OPK,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000042/0000944809-21-000042.txt
+719,0001564590-21-023676,DVAX,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021023676/0001564590-21-023676.txt
+720,0001654954-21-005701,VTGN,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1411685/000165495421005701/0001654954-21-005701.txt
+721,0001104659-21-066458,RIGL,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1034842/000110465921066458/0001104659-21-066458.txt
+722,0001193125-21-140533,ALDX,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1341235/000119312521140533/0001193125-21-140533.txt
+723,0001140361-21-019925,IONS,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/874015/000114036121019925/0001140361-21-019925.txt
+724,0001437749-21-008846,VXRT,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/72444/000143774921008846/0001437749-21-008846.txt
+725,0001104659-21-084342,UTHR,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921084342/0001104659-21-084342.txt
+726,0001741830-21-000033,KRON,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1741830/000174183021000033/0001741830-21-000033.txt
+727,0001564590-21-032781,CCCC,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021032781/0001564590-21-032781.txt
+728,0000899866-21-000037,ALXN,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899866/000089986621000037/0000899866-21-000037.txt
+729,0001193125-21-167180,AADI|ARPO,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1422142/000119312521167180/0001193125-21-167180.txt
+730,0001193125-21-153455,ORIC,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1796280/000119312521153455/0001193125-21-153455.txt
+731,0001453687-21-000086,SELB,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1453687/000145368721000086/0001453687-21-000086.txt
+732,0001564590-21-031670,STRO,2021-06-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1382101/000156459021031670/0001564590-21-031670.txt
+733,0001104659-21-082312,EGRX,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/827871/000110465921082312/0001104659-21-082312.txt
+734,0001689813-21-000097,BHVN,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689813/000168981321000097/0001689813-21-000097.txt
+735,0001104659-21-056600,KNSA,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1730430/000110465921056600/0001104659-21-056600.txt
+736,0001104659-21-075400,SRRK,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1727196/000110465921075400/0001104659-21-075400.txt
+737,0001171843-21-004088,BCRX,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/882796/000117184321004088/0001171843-21-004088.txt
+738,0001559053-21-000019,PRTA,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000155905321000019/0001559053-21-000019.txt
+739,0001564590-21-025018,NKTX,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787400/000156459021025018/0001564590-21-025018.txt
+740,0001193125-21-123584,BDTX,2021-04-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1701541/000119312521123584/0001193125-21-123584.txt
+741,0001104659-21-066941,EDIT,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1650664/000110465921066941/0001104659-21-066941.txt
+742,0001193125-21-172876,CHRS,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1512762/000119312521172876/0001193125-21-172876.txt
+743,0001193125-21-105159,ORGO,2021-04-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1661181/000119312521105159/0001193125-21-105159.txt
+744,0001104659-21-067504,ESPR,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1434868/000110465921067504/0001104659-21-067504.txt
+745,0001564590-21-018711,FGEN,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021018711/0001564590-21-018711.txt
+746,0000944809-21-000044,OPK,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000044/0000944809-21-000044.txt
+747,0000831547-21-000056,SPPI,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/831547/000083154721000056/0000831547-21-000056.txt
+748,0001193125-21-196831,MDXG,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1376339/000119312521196831/0001193125-21-196831.txt
+749,0000899923-21-000046,MYGN,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899923/000089992321000046/0000899923-21-000046.txt
+750,0001564590-21-028163,CERE,2021-05-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1805387/000156459021028163/0001564590-21-028163.txt
+751,0000914475-21-000040,NBIX,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/914475/000091447521000040/0000914475-21-000040.txt
+752,0001193125-21-150326,ATNX,2021-05-05,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1300699/000119312521150326/d266152dex991.htm
+753,0001628280-21-008966,VCEL,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/887359/000162828021008966/0001628280-21-008966.txt
+754,0001193125-21-177871,MDGL,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1157601/000119312521177871/0001193125-21-177871.txt
+755,0001193125-21-195310,KRTX,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1771917/000119312521195310/0001193125-21-195310.txt
+756,0001193125-21-156247,ORGO,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1661181/000119312521156247/0001193125-21-156247.txt
+757,0001104659-21-060967,PTGX,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1377121/000110465921060967/0001104659-21-060967.txt
+758,0001104659-21-069172,IOVA,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1425205/000110465921069172/0001104659-21-069172.txt
+759,0001485003-21-000117,SESN,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000117/0001485003-21-000117.txt
+760,0001124140-21-000050,EXAS,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1124140/000112414021000050/0001124140-21-000050.txt
+761,0001104659-21-076020,UTHR,2021-06-03,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1082554/000110465921076020/0001104659-21-076020.txt
+762,0001689548-21-000046,PRAX,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000168954821000046/0001689548-21-000046.txt
+763,0001367644-21-000070,EBS,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000070/0001367644-21-000070.txt
+764,0001493152-21-013868,VBIV,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221013868/0001493152-21-013868.txt
+765,0001683168-21-002759,CDMO,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/704562/000168316821002759/0001683168-21-002759.txt
+766,0001193125-21-185403,ANNX,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1528115/000119312521185403/0001193125-21-185403.txt
+767,0001193125-21-196716,KRTX,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1771917/000119312521196716/0001193125-21-196716.txt
+768,0001104659-21-072510,ICPT,2021-05-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1270073/000110465921072510/0001104659-21-072510.txt
+769,0001493152-21-010533,LCTX,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/876343/000149315221010533/0001493152-21-010533.txt
+770,0001564590-21-025793,HRTX,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/818033/000156459021025793/0001564590-21-025793.txt
+771,0001104659-21-046289,ISEE,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1410939/000110465921046289/0001104659-21-046289.txt
+772,0001485003-21-000088,SESN,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000088/0001485003-21-000088.txt
+773,0001193125-21-164592,AGEN,2021-05-18,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1098972/000119312521164592/0001193125-21-164592.txt
+774,0001193125-21-170431,CCXI,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1340652/000119312521170431/0001193125-21-170431.txt
+775,0001193125-21-117754,PRAX,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1689548/000119312521117754/0001193125-21-117754.txt
+776,0001564590-21-017606,FLXN,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1419600/000156459021017606/0001564590-21-017606.txt
+777,0001453687-21-000084,SELB,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1453687/000145368721000084/0001453687-21-000084.txt
+778,0001193125-21-118438,RLAY,2021-04-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1812364/000119312521118438/0001193125-21-118438.txt
+779,0001628280-21-011784,CRDF,2021-06-08,1,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021011784/0001628280-21-011784.txt
+780,0001193125-21-106338,NVTA,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521106338/0001193125-21-106338.txt
+781,0001293971-21-000030,BLUE,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000030/0001293971-21-000030.txt
+782,0001193125-21-135412,MRNA,2021-04-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1682852/000119312521135412/0001193125-21-135412.txt
+783,0001193125-21-196202,ARWR,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/879407/000119312521196202/0001193125-21-196202.txt
+784,0001125345-21-000087,MGNX,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1125345/000112534521000087/0001125345-21-000087.txt
+785,0001564590-21-026993,RNA,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1599901/000156459021026993/0001564590-21-026993.txt
+786,0001193125-21-160579,DVAX,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000119312521160579/0001193125-21-160579.txt
+787,0001557142-21-000058,KDMN,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1557142/000155714221000058/0001557142-21-000058.txt
+788,0001193125-21-114202,RCEL,2021-04-13,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1762303/000119312521114202/d129319d8k.htm
+789,0001104659-21-074104,NTRA,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1604821/000110465921074104/0001104659-21-074104.txt
+790,0001367644-21-000099,EBS,2021-05-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1367644/000136764421000099/0001367644-21-000099.txt
+791,0001193125-21-180654,AKBA,2021-06-03,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1517022/000119312521180654/d193515d8k.htm
+792,0001104659-21-085180,NVAX,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1000694/000110465921085180/0001104659-21-085180.txt
+793,0001558370-21-006939,GBIO,2021-05-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1733294/000155837021006939/0001558370-21-006939.txt
+794,0001193125-21-204891,TWST,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1581280/000119312521204891/0001193125-21-204891.txt
+795,0001664710-21-000040,KROS,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1664710/000166471021000040/0001664710-21-000040.txt
+796,0000950170-21-000359,BCAB,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1826892/000095017021000359/0000950170-21-000359.txt
+797,0001737287-21-000030,ALLO,2021-06-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1737287/000173728721000030/0001737287-21-000030.txt
+798,0001683168-21-001744,CDMO,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/704562/000168316821001744/0001683168-21-001744.txt
+799,0001564590-21-026046,FGEN,2021-05-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/921299/000156459021026046/0001564590-21-026046.txt
+800,0001453687-21-000053,SELB,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1453687/000145368721000053/0001453687-21-000053.txt
+801,0001193125-21-150240,NVTA,2021-05-04,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521150240/0001193125-21-150240.txt
+802,0001564590-21-027811,PMVP,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1699382/000156459021027811/0001564590-21-027811.txt
+803,0001564590-21-034687,CRNX,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1658247/000156459021034687/0001564590-21-034687.txt
+804,0001564590-21-032677,RDUS,2021-06-11,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1428522/000156459021032677/rdus-8k_20210609.htm
+805,0001206774-21-001453,GERN,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/886744/000120677421001453/0001206774-21-001453.txt
+806,0001124140-21-000060,EXAS,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1124140/000112414021000060/0001124140-21-000060.txt
+807,0001171843-21-004400,GBT,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1629137/000117184321004400/0001171843-21-004400.txt
+808,0001739614-21-000074,INBX,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1739614/000173961421000074/0001739614-21-000074.txt
+809,0001048477-21-000013,BMRN,2021-04-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1048477/000104847721000013/0001048477-21-000013.txt
+810,0001628280-21-012532,ARDX,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1437402/000162828021012532/0001628280-21-012532.txt
+811,0001628280-21-011446,ARDX,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1437402/000162828021011446/0001628280-21-011446.txt
+812,0001193125-21-196185,PRLD,2021-06-22,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1678660/000119312521196185/0001193125-21-196185.txt
+813,0000875320-21-000018,VRTX,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875320/000087532021000018/0000875320-21-000018.txt
+814,0001140361-21-017804,INSM,2021-05-18,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1104506/000114036121017804/0001140361-21-017804.txt
+815,0001628280-21-010750,CRDF,2021-05-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1213037/000162828021010750/0001628280-21-010750.txt
+816,0000950170-21-000394,FLXN,2021-06-25,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1419600/000095017021000394/0000950170-21-000394.txt
+817,0001193125-21-202688,CPRX,2021-06-29,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1369568/000119312521202688/0001193125-21-202688.txt
+818,0001193125-21-198674,ADVM,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501756/000119312521198674/0001193125-21-198674.txt
+819,0001193125-21-177785,VCYT,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000119312521177785/0001193125-21-177785.txt
+820,0000899923-21-000049,MYGN,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/899923/000089992321000049/0000899923-21-000049.txt
+821,0000886163-21-000080,LGND,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/886163/000088616321000080/0000886163-21-000080.txt
+822,0001193125-21-170838,KRYS,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1711279/000119312521170838/0001193125-21-170838.txt
+823,0001080709-21-000028,ARNA,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1080709/000108070921000028/0001080709-21-000028.txt
+824,0001193125-21-192224,CERE,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1805387/000119312521192224/0001193125-21-192224.txt
+825,0001104659-21-062440,YMAB,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921062440/0001104659-21-062440.txt
+826,0001193125-21-191633,EPZM,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1571498/000119312521191633/0001193125-21-191633.txt
+827,0001193125-21-144940,HZNP,2021-04-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1492426/000119312521144940/0001193125-21-144940.txt
+828,0001104659-21-076450,IRWD,2021-06-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1446847/000110465921076450/0001104659-21-076450.txt
+829,0001485003-21-000075,SESN,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1485003/000148500321000075/0001485003-21-000075.txt
+830,0001193125-21-197260,ATNX,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1300699/000119312521197260/0001193125-21-197260.txt
+831,0000875320-21-000009,VRTX,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/875320/000087532021000009/0000875320-21-000009.txt
+832,0001171843-21-003263,ANIK,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/898437/000117184321003263/0001171843-21-003263.txt
+833,0001104659-21-046666,QURE,2021-04-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921046666/0001104659-21-046666.txt
+834,0001104659-21-083495,VCEL,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/887359/000110465921083495/0001104659-21-083495.txt
+835,0001193125-21-197264,GRTS,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1656634/000119312521197264/0001193125-21-197264.txt
+836,0001217234-21-000112,CDNA,2021-06-03,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1217234/000121723421000112/cdna-2021_0603xorganxpress.htm
+837,0001104659-21-069337,YMAB,2021-05-19,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921069337/0001104659-21-069337.txt
+838,0001193125-21-146472,IBRX|NK,2021-05-03,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1326110/000119312521146472/0001193125-21-146472.txt
+839,0001564590-21-025293,RDUS,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1428522/000156459021025293/0001564590-21-025293.txt
+840,0001193125-21-129309,NVTA,2021-04-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1501134/000119312521129309/0001193125-21-129309.txt
+841,0001193125-21-156474,CPRX,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1369568/000119312521156474/0001193125-21-156474.txt
+842,0001104659-21-052322,YMAB,2021-04-20,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1722964/000110465921052322/0001104659-21-052322.txt
+843,0001193125-21-202150,MRTX,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1576263/000119312521202150/0001193125-21-202150.txt
+844,0001725160-21-000087,ZNTL,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1725160/000172516021000087/0001725160-21-000087.txt
+845,0001559053-21-000025,PRTA,2021-06-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1559053/000155905321000025/0001559053-21-000025.txt
+846,0001193125-21-157729,BBIO,2021-05-11,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1743881/000119312521157729/0001193125-21-157729.txt
+847,0001628280-21-010230,NLTX,2021-05-14,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/1404644/000162828021010230/nltxmayagm8-kform.htm
+848,0001193125-21-204698,RCEL,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1762303/000119312521204698/0001193125-21-204698.txt
+849,0001564590-21-019046,LNSR,2021-04-15,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1320350/000156459021019046/0001564590-21-019046.txt
+850,0000944809-21-000035,OPK,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000035/0000944809-21-000035.txt
+851,0001628280-21-011233,SGMO,2021-05-27,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001233/000162828021011233/0001628280-21-011233.txt
+852,0001193125-21-186792,ALDX,2021-06-09,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1341235/000119312521186792/0001193125-21-186792.txt
+853,0001193125-21-197309,CLVS,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1466301/000119312521197309/0001193125-21-197309.txt
+854,0001193125-21-193438,CDNA,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1217234/000119312521193438/0001193125-21-193438.txt
+855,0001193125-21-192345,PBYI,2021-06-17,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1401667/000119312521192345/0001193125-21-192345.txt
+856,0001140361-21-011725,IONS,2021-04-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/874015/000114036121011725/0001140361-21-011725.txt
+857,0001104659-21-082076,BPMC,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1597264/000110465921082076/0001104659-21-082076.txt
+858,0000950170-21-000371,ALEC,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1653087/000095017021000371/0000950170-21-000371.txt
+859,0001193125-21-197312,RVMD,2021-06-23,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1628171/000119312521197312/0001193125-21-197312.txt
+860,0001193125-21-170944,RCEL,2021-05-24,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1762303/000119312521170944/0001193125-21-170944.txt
+861,0001564590-21-031417,DVAX,2021-06-02,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1029142/000156459021031417/0001564590-21-031417.txt
+862,0001193125-21-169247,CGEM,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1789972/000119312521169247/0001193125-21-169247.txt
+863,0001193125-21-114200,MRNA,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1682852/000119312521114200/0001193125-21-114200.txt
+864,0001384101-21-000102,VCYT,2021-06-08,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1384101/000138410121000102/0001384101-21-000102.txt
+865,0001104659-21-062016,IRWD,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1446847/000110465921062016/0001104659-21-062016.txt
+866,0001564590-21-027584,CCCC,2021-05-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1662579/000156459021027584/0001564590-21-027584.txt
+867,0001564590-21-018398,DTIL,2021-04-12,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1357874/000156459021018398/0001564590-21-018398.txt
+868,0001104659-21-054706,AKRO,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1744659/000110465921054706/0001104659-21-054706.txt
+869,0001564590-21-023323,ARWR,2021-05-04,0,random 40,previous or repeated,0,,,https://www.sec.gov/Archives/edgar/data/879407/000156459021023323/arwr-ex991_6.htm
+870,0001293971-21-000047,BLUE,2021-06-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1293971/000129397121000047/0001293971-21-000047.txt
+871,0001493152-21-009809,VBIV,2021-04-27,0,random 40,other,0,,,https://www.sec.gov/Archives/edgar/data/764195/000149315221009809/ex99-1.htm
+872,0000944809-21-000038,OPK,2021-05-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/944809/000094480921000038/0000944809-21-000038.txt
+873,0001193125-21-150755,HZNP,2021-05-05,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1492426/000119312521150755/0001193125-21-150755.txt
+874,0001193125-21-192259,AGEN,2021-06-16,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1098972/000119312521192259/0001193125-21-192259.txt
+875,0001193805-21-000538,ARCT,2021-04-26,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1768224/000119380521000538/0001193805-21-000538.txt
+876,0001104659-21-083485,QURE,2021-06-21,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921083485/0001104659-21-083485.txt
+877,0001104659-21-085991,RUBY,2021-06-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1709401/000110465921085991/0001104659-21-085991.txt
+878,0001193125-21-189048,ARQT,2021-06-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1787306/000119312521189048/0001193125-21-189048.txt
+879,0000950170-21-000334,RARE,2021-06-10,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1515673/000095017021000334/0000950170-21-000334.txt
+880,0001193125-21-178650,APLS,2021-06-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1492422/000119312521178650/0001193125-21-178650.txt
+881,0001558370-21-004233,TGTX,2021-04-13,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1001316/000155837021004233/0001558370-21-004233.txt
+882,0001193125-21-154756,CCXI,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1340652/000119312521154756/0001193125-21-154756.txt
+883,0001193125-21-204754,CPRX,2021-06-30,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1369568/000119312521204754/0001193125-21-204754.txt
+884,0001104659-21-045264,QURE,2021-04-01,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1590560/000110465921045264/0001104659-21-045264.txt
+885,0001206774-21-001467,GERN,2021-05-14,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/886744/000120677421001467/0001206774-21-001467.txt
+886,0001731122-21-000974,AVXL,2021-05-28,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1314052/000173112221000974/0001731122-21-000974.txt
+887,0001159036-21-000032,HALO,2021-05-07,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1159036/000115903621000032/0001159036-21-000032.txt
+888,0001104659-21-062400,TWST,2021-05-06,0,unreviewed,unreviewed,0,,,https://www.sec.gov/Archives/edgar/data/1581280/000110465921062400/0001104659-21-062400.txt
