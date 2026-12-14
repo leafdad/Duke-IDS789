@@ -1,27 +1,41 @@
 # Duke University IDS-789: Fundamentals of Finance Business Models
 
-Resources for the IDS 789 final project: last year's final projects, plus sample notebooks you can use as starter code or for project ideas.
+Resources for the IDS 789 final project: final projects from past years (papers, presentations, and code), plus sample notebooks you can use as starter code or for project ideas.
 
 ## Repository Structure
 
 ```
 Duke-IDS789/
-├── Fall 2025/          # Final projects from last year (papers + presentations)
+├── Fall 2025/          # Fall 2025 final projects (papers + presentations)
+├── Fall 2026/          # Fall 2026 final projects (papers + presentations + code)
 ├── Sample Projects/    # Reference notebooks with data, one folder per project
 └── requirements.txt
 ```
 
-## Fall 2025: Past Final Projects
+## Fall 2026: Final Projects
+
+The final research papers and presentations from the four Fall 2026 teams, with links to each team's code. Each team completed a non-technical project on a financial institution's business model and a technical project built on public data.
+
+| Team | Non-Technical Project | Technical Project | Research Paper | Presentation | Code |
+|------|-----------------------|-------------------|----------------|--------------|------|
+| Team 1 | SoFi: personalization, growth, and trust | Invisible Primes: finding creditworthy borrowers inside subprime LendingClub loan grades | [PDF](<Fall 2026/Team 1 Final Research Paper - Fall 2026.pdf>) | [PDF](<Fall 2026/Team 1 Final Presentation - Fall 2026.pdf>) | [Folder](<Fall 2026/Team 1 - Code>) |
+| Team 2 | Consumer credit risk management at Capital One | Credit card default prediction on the UCI Default of Credit Card Clients dataset | [PDF](<Fall 2026/Team 2 Final Research Paper - Fall 2026.pdf>) | [PDF](<Fall 2026/Team 2 Final Presentation - Fall 2026.pdf>) | [GitHub](https://github.com/chen04301121-cmyk/ids789-credit-default) |
+| Team 3 | MUFG: earning power, capital discipline, and careers in financial analytics | Do new clinical trial registrations predict biotech stock returns? | [PDF](<Fall 2026/Team 3 Final Research Paper - Fall 2026.pdf>) | [PDF](<Fall 2026/Team 3 Final Presentation - Fall 2026.pdf>) | [Folder](<Fall 2026/Team 3 - Code>) |
+| Team 4 | Bank of America: business model and quantitative career opportunities | From probability of default to expected credit loss: mortgage credit risk modeling and economic stress testing | [PDF](<Fall 2026/Team 4 Final Research Paper - Fall 2026.pdf>) | [PDF](<Fall 2026/Team 4 Final Presentation - Fall 2026.pdf>) | [GitHub](https://github.com/Yan0309/IDS789-FinalProject) |
+
+The Team 1 and Team 3 code folders each have their own README with instructions for reproducing the results. [Teams - Code.pdf](<Fall 2026/Teams - Code.pdf>) lists where each team's code is hosted.
+
+## Fall 2025: Final Projects
 
 The final research papers and presentations from the five Fall 2025 teams. Use them to see what a finished project looks like: its scope, structure, and level of depth.
 
 | Team | Research Paper | Presentation |
 |------|----------------|--------------|
-| Team 1 | [PDF](<Fall 2025/Team1 Final Research Paper -Fall 2025.pdf>) | [PDF](<Fall 2025/Team1 Final Presentation- Fall 2025.pdf>) |
-| Team 2 | [PDF](<Fall 2025/Team2 Final Research Paper -Fall 2025.pdf>) | [PPTX](<Fall 2025/Team2 Final Presentation- Fall 2025.pptx>) |
-| Team 3 | [PDF](<Fall 2025/Team3 Final Research Paper -Fall 2025.pdf>) | [PDF](<Fall 2025/Team3 Final Presentation -Fall 2025.pdf>) |
-| Team 4 | [PDF](<Fall 2025/Team4 Final Research Paper - Fall 2025.pdf>) | [PPTX](<Fall 2025/Team4 Final Presentation- Fall 2025.pptx>) |
-| Team 5 | [PDF](<Fall 2025/Team5 Final Research Paper - Fall 2025.pdf>) | [PPTX](<Fall 2025/Team5 Final Presentation  -Fall 2025.pptx>) |
+| Team 1 | [PDF](<Fall 2025/Team 1 Final Research Paper - Fall 2025.pdf>) | [PDF](<Fall 2025/Team 1  Final Presentation - Fall 2025.pdf>) |
+| Team 2 | [PDF](<Fall 2025/Team 2 Final Research Paper - Fall 2025.pdf>) | [PPTX](<Fall 2025/Team 2 Final Presentation - Fall 2025.pptx>) |
+| Team 3 | [PDF](<Fall 2025/Team 3 Final Research Paper - Fall 2025.pdf>) | [PDF](<Fall 2025/Team 3 Final Presentation - Fall 2025.pdf>) |
+| Team 4 | [PDF](<Fall 2025/Team 4 Final Research Paper - Fall 2025.pdf>) | [PPTX](<Fall 2025/Team 4 Final Presentation - Fall 2025.pptx>) |
+| Team 5 | [PDF](<Fall 2025/Team 5 Final Research Paper - Fall 2025.pdf>) | [PPTX](<Fall 2025/Team 5 Final Research Paper - Fall 2025.pptx>) |
 
 ## Sample Projects
 
